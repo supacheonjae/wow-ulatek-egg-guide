@@ -115,8 +115,11 @@ function waves(c){
  return shots;
 }
 // Wing crests from the mage POV, registered to the octagonal floor.
-const wingAngle=25*Math.PI/180,wingLength=1.50,wingSpeed=.29;
-const wingSpan=wingLength*Math.cos(wingAngle),wingTip=wingSpan-1;
+const arenaTiles=10,arenaTile=2/arenaTiles,wingGapTiles=4;
+const wingAngle=25*Math.PI/180,wingSpeed=.29;
+// Measure the opening across the floor grid, perpendicular to travel.
+const wingSpan=(arenaTiles-wingGapTiles)*arenaTile,wingTip=wingSpan-1;
+const wingLength=wingSpan/Math.cos(wingAngle);
 function wingFrontU(age,gap,v){
  // First contact is at the shoulder of the octagon on the covered side.
  return 1+(.52+gap*v)*Math.tan(wingAngle)-age*wingSpeed;
@@ -337,7 +340,11 @@ function backdrop(c,t){
  box(22,90,674,586,'#14252b','#293c42',12);
  polygon(oct.map(toScreen),'#1b3035','#829a93',2);
  g.save();g.clip();
- for(let i=-.8;i<.99;i+=.2){line(toScreen([i,-1]),toScreen([i,1]),'#263d40');line(toScreen([-1,i]),toScreen([1,i]),'#263d40');}
+ for(let k=1;k<arenaTiles;k++){
+  const i=-1+k*arenaTile;
+  line(toScreen([i,-1]),toScreen([i,1]),'#263d40');
+  line(toScreen([-1,i]),toScreen([1,i]),'#263d40');
+ }
  polygon(oct.map(p=>toScreen(p.map(v=>.73*v))),null,'#30494a',1.6);
  const bands=c.stage===2&&t>c.w-3&&t<c.w+13.5;
  if(bands){band(c,.32,.52,'#69ded419');band(c,.54,.76,'#bba3ff19');band(c,-.68,-.48,'#69ded419');band(c,-.9,-.70,'#bba3ff19');}
@@ -373,8 +380,10 @@ function paintWaves(c,t){
    line(a,b,'#bfdc7740',2*h.r*scale);line(a,b,col,5);
    const tip=at(gap*wingTip);
    dot(tip,3.5,green);
-   line(at(gap*(wingTip+.04)),at(gap*1.03),'#b6d69b',1.4,[4,7]);
-   for(const v of [-.68,-.14,.23]){
+   const tipU=wingFrontU(age,gap,gap*wingTip),edge=Math.min(1,1.52-Math.abs(tipU));
+   if(edge>wingTip+.04)line(scPoint(c,[tipU,gap*(wingTip+.04)]),scPoint(c,[tipU,gap*edge]),'#b6d69b',1.4,[4,7]);
+   for(const fraction of [.20,.52,.84]){
+    const v=-1+fraction*wingSpan;
     const u=wingFrontU(age,gap,gap*v);
     arrow(at(gap*v),scPoint(c,[u-.087,gap*v]),col,1.8);
    }
@@ -508,7 +517,7 @@ function cue(c,t){
  if(c.stage===1&&t>=c.w+14.5||c.stage===2&&t>=c.second+.8)return ['빈자리로 흉물 돔 소킹','알이 없습니다. 파도를 피해서 가까운 돔 안으로 갑니다.','직업별 자리를 찾아 빙 돌아갈 필요가 없습니다.'];
  if(c.stage===1){
   if(t<c.w-1)return ['알이 빠지면 딜 자리로','꼬리를 등지고 울라텍·중앙 쪽으로 복귀합니다.','꼬리는 가장 가까운 대상을 때립니다. 딜러가 앞에 남지 않습니다.'];
-  return ['빈 쪽으로 파도 통과','지금 열린 '+direction(c,t<c.w+6.5?c.gap:-c.gap)+'으로 돕니다.','빈틈을 지난 뒤 보스·중앙 쪽에서 다음 벽을 봅니다.'];
+  return ['빈 쪽으로 파도 통과',direction(c,t<c.w+6.5?c.gap:-c.gap)+'에 열린 약 '+wingGapTiles+'칸의 틈으로 돕니다.','빈틈을 지난 뒤 보스·중앙 쪽에서 다음 벽을 봅니다.'];
  }
  if(t>=c.w-3.5&&t<=c.w+4.3)return ['법사, 꼬리 파도 빈 줄 선점','6시 꼬리 앞 점선 두 줄 사이에 미리 섭니다.',earlyWing(c,4)?'첫 벽은 점멸로 넘고 착지점에서 후속 파도를 확인합니다.':'내 쪽이 2날개면 꼬리 파도를 흘리고 점멸을 남깁니다.'];
  if(t<c.w-2)return ['날개가 열리기 전','근딜은 보스 앞으로, 순간이동조는 양 끝으로 갑니다.','법사는 꼬리 파도의 발사점을 보고 빈 줄을 준비합니다.'];
