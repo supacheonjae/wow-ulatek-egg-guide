@@ -158,8 +158,12 @@ body[data-phase="3"] .track:before{flex-shrink:0}
  <tr><th>양탱 · 특임 3</th><td>7:46.6</td><td>7:55.6</td><td>8:00.6</td></tr>
  <tr><th>양탱 · 신사</th><td>9:30.6</td><td>9:43.6</td><td>9:48.7</td></tr></tbody></table>
  <p>두 대상자에게서 각각 7미터 안에 함께 들어갑니다. 정화가 걸리면 발사까지 5초입니다. 1차 오른쪽 탱커와 3차 위쪽 탱커는 로그 위치에서 8시로 쏘면 본대 가까이 지나가므로, 도식에서는 바깥으로 더 벌렸습니다. 2차 특임 3은 12시로 쏴도 본대에서 비껴가도록 6시 단상 안쪽까지 갑니다.</p>
+ <h3>9시 단상 · 어미의 분노</h3>
+ <p>2탱은 7:48.3에 죽음의 진군을 사용했습니다. 7:52.4부터 7:55.1까지 아홉 번의 피격 좌표가 같습니다. 울라텍 정면의 파란 원은 이 탱커가 서 있던 자리입니다. 두 대상자가 여기에 원을 겹치고 2탱은 소킹이 끝나는 7:55.6까지 자리를 지킵니다.</p>
  <h3>흉물 돔과 파도</h3>
  <p>곪은 폭발은 7:45.1과 8:17.5에 적중합니다. 흉물에서 10미터 안에 들어오세요. 울라텍 본체가 부식의 파도를 쏜 시각은 7:06.6, 8:01.6, 8:51.6, 9:35.6입니다.</p>
+ <p>선혈 방울꼬리 10회의 시전 위치와 방향을 첫 울라텍 12시 기준으로 돌렸습니다. 일반 뒷파도는 안쪽으로 약 12도 기울고, 마지막 추가 두 발은 가로축에서 약 37도로 들어옵니다. 한 쌍의 초록 구슬이 한 발입니다. 투사체의 폭과 속도는 영상과 피격 시각을 바탕으로 추정했습니다.</p>
+ <p class="sources"><a href="https://www.youtube.com/watch?v=41zMLWs17uU&amp;t=375s" target="_blank" rel="noreferrer">탱커 시점 6:15 ↗</a><a href="https://www.youtube.com/watch?v=41zMLWs17uU&amp;t=487s" target="_blank" rel="noreferrer">뒷파도 8:07 ↗</a><a href="https://www.youtube.com/watch?v=41zMLWs17uU&amp;t=583s" target="_blank" rel="noreferrer">마지막 단상 9:43 ↗</a><a href="https://www.wowhead.com/ko/spell=1298367" target="_blank" rel="noreferrer">어미의 분노 ↗</a></p>
  <h3>비명꾼 등장과 차단</h3>
  <p>8:30.1에 징표를 나눠 잡습니다. 동그라미는 8:45.9 시전, 8:46.5 전사 차단입니다. 별은 8:46.3 시전, 8:46.8 도적 차단입니다.</p>
  </div>
@@ -1247,17 +1251,21 @@ const cues=[
  [415.619,'첫 정화 · 세 방향으로 이탈','1탱은 오른쪽 끝, 특임 1은 9시 바깥, 특임 2는 9시 위쪽으로 갑니다. 화살표는 본대에서 빼세요.'],
  [420.626,'정화 발사 · 알 마무리','정화가 나가면 복귀합니다. 2번 죽기가 다시 당긴 알까지 파도가 오기 전에 모두 깹니다.'],
  [426.59,'첫 파도 · 오른쪽 틈','12시를 보고 오른쪽으로 피합니다. 반대편에서 오는 파도 사이로 돌아와 9시 쪽으로 붙습니다.'],
- [432.07,'12시 붕괴 대비','바깥을 따라 9시로 빠집니다. 2탱은 6시 흉물 앞으로 가서 독성 배양을 가로막습니다.'],
+ [428.291,'뒷파도 · 두 발 사이','양쪽에서 좁혀 오는 독액을 보고 가운데로 돌아옵니다. 왼쪽 투사체가 지나기 전에 9시로 꺾지 마세요.'],
+ [432.07,'뒷파도 통과 후 9시로','두 발 사이를 통과한 본대는 9시로 이동합니다. 2탱은 6시의 흉물 앞으로 갑니다.'],
  [440.107,'9시 집결 · 2탱은 6시','본대는 9시로 모입니다. 2탱은 흉물과 독성 배양 사이에 섭니다.'],
  [443.23,'독성 배양 가로막기','2탱이 마지막 타격까지 가로막습니다. 본대는 9시에 남아 2탱에게서 나오는 파도를 피합니다.'],
  [447.23,'흉물을 9시로','2탱은 흉물을 데리고 합류합니다. 본대는 울라텍을 보고 오른쪽에 자리를 잡습니다.'],
  [461.1,'흉물 돔 ① · 오른쪽 본대','곪은 폭발이 끝날 때 모두 돔 안에 섭니다. 물어뜯기 대상자는 왼쪽 탱커 자리를 확인하세요.'],
- [465.10,'돔 소킹 완료 · 왼쪽 겹치기','2탱이 어미의 분노를 맞을 자리에 두 원을 겹칩니다. 본대는 오른쪽에 남습니다.'],
+ [465.10,'돔 소킹 완료 · 2탱 정면 이동','2탱은 울라텍 정면에 붙습니다. 두 대상자는 왼쪽에서 2탱 자리가 두 원 안에 들도록 겹칩니다.'],
  [466.633,'물어뜯기 ② · 양탱과 특임 3','두 대상자가 2탱에게 붙습니다. 1탱과 특임 3도 두 원에 함께 들어갑니다.'],
- [472.10,'밀리는 2탱을 따라가기','2탱이 밀리는 동안 두 대상자도 같이 움직입니다. 2탱이 두 원 안에 계속 있는지 보세요.'],
+ [468.338,'2탱 · 죽음의 진군','2탱은 진군을 켜고 울라텍 정면에 붙습니다. 물어뜯기 대상자 둘이 탱커 위치에 맞춥니다.'],
+ [472.098,'어미의 분노 · 2탱 고정','9타가 끝날 때까지 2탱은 움직이지 않습니다. 사거리를 벗어나면 공대 전체가 맞습니다.'],
+ [475.09,'9타 완료 · 소킹 유지','불안정한 정화가 걸리면 빠집니다.'],
  [475.616,'두 번째 정화 · 6시 활용','1탱은 위쪽 끝, 2탱은 아래쪽 끝, 특임 3은 6시로 갑니다. 본대를 향하는 화살표가 없는지 확인하세요.'],
  [480.64,'정화 발사 · 파도 준비','정화가 나가면 6시 방향으로 모입니다. 9시를 보고 왼쪽 틈을 확인합니다.'],
  [481.58,'두 번째 파도 · 6시 이동','파도 틈을 지나 흉물과 함께 6시로 갑니다. 9시가 무너지기 전에 건너세요.'],
+ [482.542,'뒷파도 · 6시 쪽으로','3시에서 두 발이 시차를 두고 들어옵니다. 먼저 아래로 빠져 흉물과 함께 6시로 건너갑니다.'],
  [491.108,'6시 집결 · 흉물 붙이기','6시로 건너온 흉물에 바짝 붙습니다. 두 번째 돔이 짧으니 미리 들어가세요.'],
  [495.55,'흉물 돔 ② · 전원 안쪽','곪은 폭발을 돔 안에서 넘깁니다. 이후 흉물을 마무리하고 다음 알에 대비합니다.'],
  [497.541,'흉물 마무리 · 3시 확인','6시와 3시 단상만 남았습니다. 2번 죽기는 6시 단상에서 3시 알을 당길 준비를 합니다.'],
@@ -1267,42 +1275,71 @@ const cues=[
  [524.3,'흉포한 메아리 차단','동그라미는 전사 자루 공격, 별은 도적 발차기입니다. 두 시전을 모두 끊습니다.'],
  [526.802,'두 차단 완료 · 파도 준비','비명꾼을 공격하면서 6시를 보고 오른쪽 틈으로 이동합니다.'],
  [531.59,'세 번째 파도 · 복귀','첫 파도를 통과하면 뒤쪽 파도 사이로 복귀합니다. 비명꾼을 마저 잡습니다.'],
+ [532.748,'뒷파도 · 중앙 틈으로','12시에서 사선으로 오는 두 발 사이를 지납니다. 먼저 오는 쪽을 확인하고 가운데 틈을 유지하세요.'],
  [540.10,'어미의 분노 · 1탱 유지','1탱은 밀려나도 사거리를 유지합니다. 본대는 마지막 3시 단상으로 이동할 준비를 합니다.'],
  [544.10,'6시 붕괴 대비','독물에 들어가지 않게 단상 바깥쪽을 따라 3시로 건너갑니다.'],
  [552.118,'3시 · 마지막 단상','본대는 뒤쪽에 모입니다. 양탱과 특임 4 신사는 물어뜯기 대상자와 함께 앞쪽으로 움직일 준비를 합니다.'],
  [565.11,'마지막 물어뜯기 준비','두 대상자는 겹쳐 서고 양탱과 신사가 합류합니다. 다섯 명이 함께 움직일 수 있게 앞을 비웁니다.'],
  [570.63,'물어뜯기 ③ · 양탱과 신사','대상자 둘과 소킹조 셋은 한 덩어리로 움직입니다. 파도 틈이 보이면 울라텍 쪽으로 바짝 붙으세요.'],
  [573.3,'같은 틈 · 앞 소킹과 뒤 본대','두 원과 양탱·신사는 틈 맨 앞, 본대는 같은 틈 뒤쪽입니다. 옆 파도가 지날 때까지 간격을 지킵니다.'],
- [581.68,'옆 파도 · 소킹 유지','두 대상자는 앞쪽에서 겹친 채 기다립니다. 양탱과 신사는 정화가 걸린 뒤에 빠집니다.'],
- [583.633,'마지막 정화 · 심장 집중','양탱은 서로 다른 모서리 바깥으로, 복원 신사는 독물로 이탈합니다. 본대는 심장을 공격합니다.'],
+ [577.236,'뒷파도 · 앞뒤 간격 유지','9시에서 오는 두 투사체가 안쪽으로 모입니다. 소킹조는 틈 앞쪽, 본대는 같은 쪽 뒤편을 유지합니다.'],
+ [581.677,'추가 사선 · 소킹 먼저','11시와 7시 쪽에서 두 발이 더 들어옵니다. 앞줄은 두 원에 머물다가 정화가 걸리면 빠집니다.'],
+ [583.633,'마지막 정화 · 심장 집중','양탱은 위아래 모서리 밖으로, 신사는 독물로 나갑니다. 본대는 사선 두 발 사이에서 심장을 공격합니다.'],
  [586.5,'신사 이탈 · 탱커만 발사','신사는 정화 만료 전에 사망하는 공대 택틱입니다. 구원의 영혼으로 힐하고 만료 시 복원으로 부활합니다.'],
  [588.67,'정화 발사 · 심장 마무리','두 탱커가 본대 밖으로 정화를 뺍니다. 나머지는 맹독심장을 끝까지 공격합니다.'],
  [end,'울라텍 처치','20번 전투의 처치 시점입니다. 단상이나 장면을 선택해 다시 연습할 수 있습니다.']
 ];
-const chapters=cues.filter(([t])=>![387.11,397.09,412.08,420.626,447.23,465.10,480.64,497.541,515.9,526.802,540.10,565.11,581.68,586.5,end].includes(t)).map(([t,n])=>[t,n]);
+const chapters=cues.filter(([t])=>![387.11,397.09,412.08,420.626,447.23,465.10,480.64,497.541,515.9,526.802,540.10,565.11,475.09,586.5,end].includes(t)).map(([t,n])=>[t,n]);
 const cue=t=>cues.findLast(v=>v[0]<=t).slice(1);
 const teal='#69efdb',blue='#83c7ff',red='#ff887e',gold='#ffda86',mint='#bcf876',pink='#ff91ae',lilac='#d5adff',white='#eff8ff',orange='#ffac69';
 const cl=x=>Math.max(0,Math.min(1,x)),mix=(a,b,k)=>a+(b-a)*k,lerp=(a,b,k)=>a.map((n,i)=>mix(n,b[i],k)),add=(p,x,y)=>[p[0]+x,p[1]+y];
 const rot=([x,y],n)=>[[x,y],[y,-x],[-x,-y],[-y,x]][n];
 function pos(t,A){const i=A.findIndex(a=>a[0]>t);if(i<=0)return A[i===0?0:A.length-1].slice(1);const a=A[i-1],b=A[i];return lerp(a.slice(1),b.slice(1),(t-a[0])/(b[0]-a[0]))}
-const raidRoute=[[start,16,-5],[374.8,15,-15],[377,2,-21],[395,1,-21],[401,0,-21],[425,0,-21],[427.85,15,-24],[429.7,15,-24],[431.7,0,-22],[434,-4,-22],[437,-17,-19],[440,-23,-6],[443,-24,-7],[455,-22,-3],[461,-23,-4.5],[476,-23,-4.5],[478,-22,1],[480,-22,4.5],[485,-22,7],[488,-15,21],[491,-8,22],[497.6,-6,21],[502,0,22],[528,1,22],[531,-13,24],[534,-13,24],[536,-2,22],[539,0,22],[544,4,22],[548,18,15],[551,21,6],[556,21,2],[572,21,2],[575,22,-13],[584.3,22,-13],[587,22,1],[590.4,24,5]];
+// Cast positions and facing in fight 20. WCL facing is stored in hundredths
+// of a radian. Apply the same fixed rotation as the north-up positions.
+const tails=[
+ [21,428.291,-21.9,52.4,-529], [22,428.291,21.1,51.9,-572],
+ [23,482.542,51.1,21.9,-684], [24,482.934,51.4,-21.1,-727],
+ [25,532.748,21,-51.2,-215], [26,533.149,-21,-50.4,-258],
+ [27,577.236,-52.2,21.9,-414], [28,577.236,-51,-20.7,-371],
+ [29,581.677,-21.9,52.4,-458], [30,581.677,-21,-50.4,-328]
+].map(([id,time,x,y,facing])=>{
+ const a=facing*.01+5*Math.PI/4;
+ return {id,time,origin:[x,y],heading:[Math.cos(a),Math.sin(a)],facing};
+});
+// Replay anchor estimates 12.8–13.9 normalized units/s from impacts on the first three platforms.
+// Display a short paired crest around the projected center. Its width isn't a spell radius.
+const speedTail=13.25,crestOffset=1.85,crestRadius=2.15;
+function flight(s,t){
+ const [x,y]=s.heading,d=(t-s.time)*speedTail;
+ return add(s.origin,x*d,y*d);
+}
+const pair=(s,t)=>[-1,1].map(k=>add(flight(s,t),-s.heading[1]*k*crestOffset,s.heading[0]*k*crestOffset));
+const tankSpot=[-31.7,-1.3],bossWest=[-45.8,-1.3];
+const hits=[472.440,472.754,473.090,473.435,473.768,474.107,474.433,474.756,475.090];
+const tankRoute=[[465.10,-23.2,6],[465.50,-21.4,5.8],[466,-21.9,2.6],[466.63,-25.7,3.1],[467.473,-29,-.8],[468.338,-30,-1.2],[469.5,-31,-.8],[470,-30.7,-1.1],[471.611,-30.7,-1.1],[472,-31.3,-1.2],[472.098,...tankSpot],[475.616,...tankSpot]];
+
+
+const raidRoute=[[start,16,-5],[374.8,15,-15],[377,2,-21],[395,1,-21],[401,0,-21],[425,0,-21],[427.85,15,-24],[429.7,15,-24],[431.7,0,-19],[433,-.9,-15.3],[434.1,-.9,-15.3],[437,-17,-19],[440,-23,-6],[443,-24,-7],[455,-22,-3],[461,-23,-4.5],[476,-23,-4.5],[478,-22,1],[480,-22,4.5],[485,-22,7],[488,-15,21],[491,-8,22],[497.6,-6,21],[502,0,22],[528,1,22],[531,-13,24],[534,-13,24],[536,-2,21],[537.55,.7,15.5],[538.8,.7,15.5],[540.3,1.5,21.5],[544,4,22],[548,18,15],[551,21,6],[556,21,2],[572,21,2],[575,22,-13],[584.3,22,-13],[587,22,1],[590.4,24,5]];
 const raid=t=>pos(t,raidRoute);
+const incubatorRoute=[[432,3,-22],[435,20,-17],[439,20,14],[442,7.2,25.4],[450,7.2,25.4],[454,-5,24],[457,-20,16],[460,-32,3]];
+const released=(b,t)=>lerp(pos(t,b.center),[[-4,-23],[-23,-4.5],[24,-1]][bites.indexOf(b)],cl((t-b.soak)/2.4));
 const wretchRoute=[[429.19,0,26],[453,0,26],[456,-15,21],[459,-26,0],[484,-26,0],[488,-19,19],[492,-7,26],[499,-7,26],[503,0,26]];
-const busters=[[382.08,387.11,390.11,[4,-35],[4,-29]],[467.10,472.10,475.10,[-34,4],[-28.5,4]],[535.10,540.10,543.1,[2,35],[2,29]]];
+const busters=[[382.08,387.11,390.11,[4,-35],[4,-29]],[467.078,472.098,475.090,tankSpot,tankSpot],[535.10,540.10,543.1,[2,35],[2,29]]];
 const bites=[
  {cast:397.09,begin:402.603,soak:415.619,fire:420.626,names:['1탱','특1','특2'],center:[[402,-16,-32]],exit:[[25,-28],[-36,-2],[-30.6,-22]]},
- {cast:461.12,begin:466.633,soak:475.616,fire:480.64,names:['1탱','2탱','특3'],center:[[466,-34,4],[472.10,-34,4],[475.10,-28.5,4]],exit:[[-36.8,-17.8],[-39.7,10.2],[-6.8,24]]},
+ {cast:461.12,begin:466.633,soak:475.616,fire:480.64,names:['1탱','2탱','특3'],center:[[466.633,-30.8,3],[467.6,-31.7,2.6]],exit:[[-36.8,-17.8],[-39.7,10.2],[-6.8,24]]},
  {cast:565.11,begin:570.63,soak:583.633,fire:588.67,names:['1탱','2탱','신사'],center:[[570,34,2],[572,34,2],[575,35,-14],[584,35,-14]],exit:[[45,15.7],[43,-23],[49,-16]]}
 ];
 const dirs=[[0,-1],[Math.sqrt(.75),.5],[-Math.sqrt(.75),.5]];
 const biteAt=t=>bites.find(b=>t>=b.begin-1.45&&t<b.fire+3.6);
 const special=(b,t,i)=>{
  const c=pos(t,b.center),j=bites.indexOf(b),off=rot([[-3.8,1.5],[0,-3.8],[3.8,1.5]][i],j===2?3:j);
- const from=j===2?add(c,...[[0,-3.4],[3.3,.1],[0,3.5]][i]):j===1&&i===1?add(c,-1.7,0):j===0&&i===0?add(c,3.8,1.5):j===0&&i===2?add(c,-3.8,1.5):add(c,...off);
+ const from=j===2?add(c,...[[0,-3.4],[3.3,.1],[0,3.5]][i]):j===1?(i===1?pos(t,tankRoute):i===0?add(c,-3.9,1.1):add(c,2.65,3.45)):j===0&&i===0?add(c,3.8,1.5):j===0&&i===2?add(c,-3.8,1.5):add(c,...off);
  if(j===0&&i===0&&t>b.soak&&t<=b.fire)return pos(t,[[b.soak,...from],[416.731,-9.2,-29.9],[418,-2.6,-34.3],[419,7,-34],[420,17.4,-33.6],[420.52,...b.exit[0]]]);
- if(t<b.begin)return lerp(raid(t),from,cl(1+(t-b.begin)/1.45));
+ if(t<b.begin)return j===1&&i===1?from:lerp(raid(t),from,cl(1+(t-b.begin)/1.45));
  if(t<=b.soak)return from;
- const end=b.exit[i],x=cl((t-b.soak)/(j===2&&i===2?2.1:4.45));
+ const end=b.exit[i],x=cl((t-b.soak)/(j===2&&i===2?2.1:j===2&&i===0?3.8:4.45));
  if(j===2&&i===2||t<=b.fire+.4)return lerp(from,end,x);
  // Return around the central pool, never through the broken northern floor.
  const k=cl((t-b.fire-.4)/3.2);
@@ -1335,22 +1372,22 @@ const supports=[
  [[start,-20,32],[382.61,-20,32],[383.6,-9,31],[387,17,21],[391,20,-6],[394,6,-19]],
  [[407,-20,31],[412.45,-20,31],[413.3,-8,31],[417,16,20],[421,21,-6],[424,6,-19]]
 ];
+// Boss walls retain the original gap and speed. Tail shots use flight() instead.
 const waves=[
- // clock, platform, launch, gap near the raid, half-width, travels from rear
- [426.59,0,426.59,15,8,false],[428.29,0,428.29,0,9,true],
- [481.58,1,481.58,-7,8,false],[482.54,1,482.93,-15,12,true],
- [531.59,2,531.59,13,8,false],[532.75,2,533.15,0,9,true],
- [575.61,3,575.61,-13,8.6,false],[577.24,3,577.24,-13,8.6,true],[581.68,2,581.68,-30,13,true],[581.68,0,581.68,30,13,true]
+ [426.59,0,426.59,15,8],[481.58,1,481.58,-7,8],
+ [531.59,2,531.59,13,8],[575.61,3,575.61,-13,8.6]
 ];
 function timing(t){
  const b=biteAt(t);if(b&&t<b.fire)return t>=b.soak?['정화 발사',b.fire]:t<b.begin?['물어뜯기',b.begin]:['소킹 완료',b.soak];
  for(const [a,z] of [...domes,...breaks])if(t>=a&&t<z)return [z-a>6?'단상 붕괴':'돔 소킹',z];
  for(const [a,z] of [[377.092,382.13],[407.078,412.08],[505.078,510.08],[524.3,526.507],[526.507,526.802],[442,447.23]])if(t>=a&&t<z)return [a===442?'배양 종료':a>524?'차단':'알 낙하',z];
- for(const [a,,z,,,back] of waves)if(!back&&t>=a-4.5&&t<a)return ['파도 발사',z];
+ for(const [a,,z] of waves)if(t>=a-4.5&&t<a)return ['파도 발사',z];
  for(const [a,z] of busters)if(t>=a&&t<z)return ['어미의 분노',z];
 }
-const legendKey=t=>biteAt(t)?'purge':t>=505&&t<541?'kicks':t>=429&&t<505?'dome':t<425?'eggs':'move';
+const legendKey=t=>tails.some(s=>t>=s.time-1.5&&t<s.time+7.3)?(t<570?'tail':'lastWave'):biteAt(t)?'purge':t>=505&&t<541?'kicks':t>=429&&t<505?'dome':t<425?'eggs':'move';
 const keys={
+ tail:[['dot',teal,'본대'],['wave',mint,'정면 파도'],['●','#d0f66a','꼬리 투사체'],['T',blue,'탱커']],
+ lastWave:[['dot',teal,'본대'],['zone',gold,'대상자 2명'],['T',blue,'탱커'],['●','#d0f66a','꼬리 투사체'],['wave',pink,'정화']],
  eggs:[['dot',teal,'본대'],['oval',mint,'알'],['wave',pink,'죽손 1'],['wave',lilac,'죽손 2'],['wave',gold,'넉백']],
  purge:[['dot',teal,'본대'],['zone',gold,'대상자 2명'],['T',blue,'탱커'],['dot',lilac,'특임'],['wave',pink,'정화']],
  dome:[['dot',teal,'본대'],['◆',lilac,'흉물'],['zone',blue,'흉물 돔'],['wave',mint,'파도']],
@@ -1362,17 +1399,17 @@ const measured=[
  [[-36.8,-17.8],[-39.7,10.2],[-5.4,24.7],[-20.3,28.9],[-21,-14.3]],
  [[41.6,15.7],[38.7,-10.4],[39,-20.2]]
 ];
-const viewPath=[[start,0,0,8.35],[393,0,0,8.35],[398,-8,-26,15.3],[405,-8,-26,15.3],[409,0,0,8.35],[421,0,0,8.35],[425,0,-7,9.2],[428,0,-7,9.2],[432,0,0,8.35],[448,0,0,8.35],[456,-20,0,11.3],[460,-26,0,15],[473,-26,0,15],[476,-20,2,10.6],[484,-20,2,10.6],[490,-8,18,12],[499,-8,18,12],[505,0,0,8.35],[512,0,0,8.35],[518,0,17,11],[523,0,23,13.8],[528,0,23,13.8],[531,0,10,9.9],[538,0,10,9.9],[543,8,15,11.25],[549,16,10,10.4],[556,23,0,11],[567,23,0,11],[571,25,-5,12.5],[583,25,-5,12.5],[586,23,0,10.3]];
+const viewPath=[[start,0,0,8.35],[393,0,0,8.35],[398,-8,-26,15.3],[405,-8,-26,15.3],[409,0,0,8.35],[421,0,0,8.35],[425,0,-7,9.2],[426.25,0,-7,9.2],[428.25,0,0,8.05],[432,0,0,8.35],[448,0,0,8.35],[456,-20,0,11.3],[460,-26,0,15],[475.616,-26,0,15],[478.05,-20,2,10.6],[482,-4,0,8.5],[484,-4,0,8.5],[487,-13,7,10.2],[490,-8,18,12],[499,-8,18,12],[505,0,0,8.35],[512,0,0,8.35],[518,0,17,11],[523,0,23,13.8],[528,0,23,13.8],[531,0,3,8.45],[533,0,0,8.15],[538,0,10,9.9],[543,8,15,11.25],[549,16,10,10.4],[556,23,0,11],[567,23,0,11],[571,25,-5,12.5],[575,25,-5,12.5],[577.1,7,0,9.45],[580,7,0,9.45],[581.6,7,0,8.0],[582.7,7,0,8.0],[585.8,23,0,10.3]];
 const tile=[[-31,-31],[-18,-44],[18,-44],[31,-31],[9,-9],[-9,-9]];
 const polygon=i=>tile.map(p=>rot(p,i));
 const fits=p=>Math.max(...p.map(Math.abs))<=44&&Math.abs(p[0])+Math.abs(p[1])<=62&&Math.max(...p.map(Math.abs))>=9;
 function waveParts(w,t){
- const [a,n,z,x,h,back]=w,ls=[];
+ const [a,n,z,x,h]=w,ls=[];
  for(let i=0;i<2;i++){
-  const q=t-(i===0?a:z),y=(back?1:-1)*(46-17.7*q);
+  const q=t-(i===0?a:z),y=17.7*q-46;
   if(q<0||q>5.16)continue;
   const l=i?x+h:-54,r=i?54:x-h;
-  ls.push([rot([l,y],n),rot([r,y],n),rot([0,back?-1:1],n)]);
+  ls.push([rot([l,y],n),rot([r,y],n),rot([0,1],n)]);
  }
  return ls
 }
@@ -1404,9 +1441,12 @@ function render(g,t,view='auto',compare=false){
  function pulse(p,c,k){circle(p,14+cl(k)*35,dim(c,.2*(1-k)),dim(c,1-k),3)}
  function markRaid(p){
   const a=P(p);
+  const tight=Math.min(cl((t-431)/.5),cl((435.5-t)/.5))+Math.min(cl((t-536)/.5),cl((540.6-t)/.5));
+  g.save();g.translate(...a);g.scale(1-tight*.36,1-tight*.36);g.translate(-a[0],-a[1]);
   circle(a,26,'#0d292c',teal,2.2);
   for(const [x,y] of [[-10,7],[10,7],[0,-9]])circle(add(a,x,y),7,teal);
-  const d=S===3?[-65,0]:S===1?[43,-32]:S===2?[0,-46]:[0,46];
+  g.restore();const rearGap=t>=431&&t<=435.5||t>=536&&t<=540.6;
+  const d=rearGap?[0,S===0?47:-47]:S===3?[-65,0]:S===1?[43,-32]:S===2?[0,-46]:[0,46];
   tag(add(a,...d),'본대',teal,21);
  }
  const grd=g.createRadialGradient(600,437,100,600,437,790);grd.addColorStop(0,'#143630');grd.addColorStop(1,'#091622');
@@ -1445,7 +1485,7 @@ function render(g,t,view='auto',compare=false){
   const p=P(rot([0,-48],i));
   if(i===S) {
    const heart=t>=583.605;
-   const a=P(rot([0,-42.5],i)),shade=heart?pink:red;
+   const a=P(i===1?bossWest:rot([0,-42.5],i)),shade=heart?pink:red;
    circle(a,29,'#371f2d',shade,3.5);
    poly([[-13,-8],[0,-15],[13,-8],[9,5],[0,15],[-9,5]].map(q=>add(a,...rot(q,i))),shade);
    tag(i===2?add(a,110,0):i===3?add(a,90,0):i===1?add(a,-95,0):p,heart?'맹독심장':clocks[i]+'  울라텍',shade,23)
@@ -1454,16 +1494,18 @@ function render(g,t,view='auto',compare=false){
  if(now&&t>=now[0]){
   const danger=P(rot([0,-45],S));g.save();clip();circle(danger,13*u,'#ff735c33',red,3);g.restore();
   const mid=[[-18,-19],[-18,19],[18,18]][S],target=rot([0,-24],S+1);
-  if(t<now[1]-2.8){arrow(P(R),P(mid),teal,5);arrow(P(mid),P(target),teal,5,true,16)}
-  else arrow(P(R),P(target),teal,5,true,10)
+  if(S!==0||t>=434.1){
+   if(t<now[1]-2.8){arrow(P(R),P(mid),teal,5);arrow(P(mid),P(target),teal,5,true,16)}
+   else arrow(P(R),P(target),teal,5,true,10)
+  }
  }
- // Main casts, opposite pairs, then two lateral casts on the last platform.
+ // Front walls from Ula’tek.
  for(const w of waves){
-  const [a,n,z,x,h,rear]=w;
-  if(t<a-(rear?1.2:2.2)||t>z+5.2)continue;
-  const col=rear?'#78dbee':mint;
+  const [a,n,z,x,h]=w;
+  if(t<a-2.2||t>z+5.2)continue;
+  const col=mint;
   g.save();clip();
-  if(!rear&&t<a+2.8){
+  if(t<a+2.8){
    poly([[x-h,-46],[x+h,-46],[x+h,2],[x-h,2]].map(p=>P(rot(p,n))),'#7fffc91b');
    for(const v of [x-h,x+h])line(P(rot([v,-44],n)),P(rot([v,2],n)),'#88f6c269',2.5,[7,8]);
   }
@@ -1477,11 +1519,55 @@ function render(g,t,view='auto',compare=false){
    }
   }
   g.restore();
-  if(!rear&&t<a+.5){
+  if(t<a+.5){
    const goal=rot([x,-23],n);arrow(P(R),P(goal),teal,4,true,8);
    tag(P(rot([x,n===3?-12:n===1?-31:-36],n)),'틈',teal,22)
   }
  }
+ // Paired projectiles cross empty space as well as intact platforms. Each shot
+ // keeps its own cast origin, facing and clock, including the two crossing shots.
+ for(const shot of tails){
+  const dt=t-shot.time;if(dt< -1.55||dt>8.55)continue;
+  const v=shot.heading,s=P(shot.origin),p=P(flight(shot,t)),r=crestRadius*u;
+  const alpha=cl((dt+1.55)/.45)*cl((8.55-dt)/.8);
+  const col='#cef566';
+  g.save();g.globalAlpha*=alpha;
+  if(dt<1.5){
+   const k=cl(1-dt/1.5);
+   circle(s,18,'#173229e6',dim(col,k),2.6);
+   diamond(s,10,col);
+   const preview=P(flight(shot,shot.time+1.22));
+   if(dt<0)arrow(s,preview,dim(col,.82),4,true,4);
+  }
+  if(dt<0){g.restore();continue}
+  // A short dashed lead indicates direction only. It is not a damage strip.
+  const tip=P(flight(shot,t+.92));
+  arrow(add(p,v[0]*r,v[1]*r),tip,dim(col,.57),2.8,true,0);
+  g.translate(...p);g.rotate(Math.atan2(v[1],v[0]));
+  const len=Math.min(10*u,Math.max(0,dt*speedTail*u));
+  if(len>1){
+   const wake=g.createLinearGradient(-len,0,0,0);
+   wake.addColorStop(0,'#86cd5b00');wake.addColorStop(.68,'#93d84738');wake.addColorStop(1,'#bddf525c');
+   for(const k of [-1,1]){
+    const y=k*crestOffset*u;
+    g.beginPath();g.moveTo(-len,y*.58);
+    g.quadraticCurveTo(-len*.44,y*.63,-r*.16,y-r*.86);
+    g.lineTo(0,y+r*.86);g.quadraticCurveTo(-len*.51,y*1.28,-len,y*.58);
+    fill(wake);
+    line([-len*.84,y*1.31],[-r*.58,y*1.58],dim('#d5fa72',.44),2);
+   }
+  }
+  for(const k of [-1,1]){
+   const y=k*crestOffset*u;
+   const bulb=g.createRadialGradient(r*.42,y-r*.22,r*.02,0,y,r);
+   bulb.addColorStop(0,'#f6ffad');bulb.addColorStop(.35,'#c0ea43');bulb.addColorStop(.8,'#72b428');bulb.addColorStop(1,'#4b841e');
+   circle([0,y],r,bulb,'#182b19',3.5);
+   g.beginPath();g.arc(0,y,r-.9,-1.65,1.65);fill(null,'#eeffa1',2.8);
+   circle([r*.42,y-r*.26],Math.max(2,r*.14),'#ffffe7');
+  }
+  g.restore()
+ }
+
  if(t>=387.6&&t<400.5||t>=419.45&&t<426.4||t>=515.8&&t<518.3){
   for(const [a,z,r] of eggs){
    if(t<z||t>z+13)continue;
@@ -1506,7 +1592,7 @@ function render(g,t,view='auto',compare=false){
   diamond(P(C),19,lilac);
   if(t<459||t>=478&&t<506)tag(off(C,0,39),'흉물',lilac,20);
   if(t>=432&&t<460){
-   const T=pos(t,[[432,3,-22],[435,20,-17],[439,20,14],[442,7.2,25.4],[450,7.2,25.4],[454,-5,24],[457,-20,16],[460,-32,3]]);
+   const T=pos(t,incubatorRoute);
    if(t<442)arrow(P(T),P(t<435?[20,-17]:t<439?[20,14]:[7.2,25.4]),blue,4);
    if(t>=440.1&&t<447.4){
     const a=P([35,23.7]);line(a,P(T),gold,6,[12,7]);tag(off([27,24],0,-29),'독성 배양',gold);
@@ -1576,14 +1662,32 @@ function render(g,t,view='auto',compare=false){
  }
  for(const [i,[a,z,r,p,q]] of busters.entries()){
   if(t<a||t>r+.3)continue;
-  const w=i===0?pos(t,dks[0]):i===1?special(bites[1],t,1):lerp(p,q,cl((t-z)/3));
+  if(i===1)continue;
+  const w=i===0?pos(t,dks[0]):lerp(p,q,cl((t-z)/3));
   if(i===2)token(P(w),'1탱',blue);
   if(i===0&&t<386.2)continue;
   if(t>=z)circle(P(w),26+3*Math.sin(t*18),null,red,3);
-  const dir=i===0?[148,-25]:i===1?[0,-125]:[140,0];
+  const dir=i===0?[148,-25]:[140,0];
   tag(off(w,...dir),'어미의 분노',red,21)
  }
 
+ // Position marker, not a guessed attack-range boundary.
+ if(t>=465.10&&t<475.616){
+  const spot=P(tankSpot),boss=P(bossWest),q=P(pos(t,tankRoute));
+  const count=hits.filter(k=>t>=k).length;
+  const color=t<472.098?blue:t<475.09?red:teal;
+  line(add(boss,29,0),add(spot,-24,0),dim(color,.94),3,[6,6]);
+  circle(spot,27,'#182a36ab',color,2.8);
+  for(const k of [-1,1])line(add(spot,k*27,0),add(spot,k*35,0),color,3);
+  if(t<467.65)arrow(q,spot,blue,4,true,22);
+  const recently=count&&t-hits[count-1]<.28;
+  if(recently)pulse(spot,red,(t-hits[count-1])/.28);
+  const txt=t<468.338?'2탱 자리':t<472.098?'죽음의 진군  ·  정면 고정':t<hits[0]?'어미의 분노  ·  고정':t<475.09?'어미의 분노  '+count+' / 9':'9타 완료  ·  소킹 유지';
+  const anchor=add(spot,-18,-85);
+  line(add(spot,0,-29),add(anchor,18,18),color,2);
+  tag(anchor,txt,color,22);
+  if(!B)token(q,'2탱',blue)
+ }
  if(B){
   const {begin,soak,fire,names,center,exit}=B,c=pos(t,center),approach=cl(1+(t-begin)/1.45);
   const base=lerp(R,c,approach);
@@ -1597,8 +1701,7 @@ function render(g,t,view='auto',compare=false){
    if(t>begin-.8)tag(off(base,...dv),'대상자 × 2',gold,21);
    if(bi===2&&t>=572&&t<575)arrow(P(c),P([35,-14]),gold,4,true,12);
   }else if(t<fire){
-   const dest=[[-4,-23],[-23,-4.5],[27,-12]][bi];
-   const q=lerp(c,dest,cl((t-soak)/2.4));
+   const q=released(B,t);
    for(const d of [-1,1])circle(off(q,d*8,0),7,gold,'#0b1725',2);
   }
   const active=t<fire,dead=bi===2&&t>=585.733;
@@ -1663,7 +1766,7 @@ function render(g,t,view='auto',compare=false){
  }
  if(B&&t<B.soak){
   const name=['1탱  +  특임 1  +  특임 2','1탱  +  2탱  +  특임 3','1탱  +  2탱  +  특임 4 (신사)'][bi];
-  tag([600,844],'소킹  '+(bi+1)+'   /   '+name,gold,24)
+  tag([bi===2&&t>=580.2?790:600,844],'소킹  '+(bi+1)+'   /   '+name,gold,24)
  }else if(B&&t<B.fire&&(!compare||t<B.soak-1))tag([600,844],bi===2?'양탱은 모서리  ·  신사는 독물로':'정화  ·  세 갈래 모두 본대 밖으로',pink,23);
  else if(t>=395.8&&t<400.8||t>=424.3&&t<426.3||t>=511.78&&t<513.2){
   const a=t<405?397.866:t<450?424.639:511.78;
@@ -1676,7 +1779,7 @@ function render(g,t,view='auto',compare=false){
  g.restore()
 }
 return {start,end,stage,clocks,entries,chapters,render,cue,keys,timing,legendKey,measured,
- model:{bites,eggs,raid,dirs,rot,pos,special,fits,breaks,domes,wretchRoute,waves,waveParts}};
+ model:{tails,pair,flight,released,incubatorRoute,tankSpot,tankRoute,bossWest,hits,crestRadius,bites,eggs,raid,dirs,rot,pos,special,fits,breaks,domes,wretchRoute,waves,waveParts}};
 })();
 
 const $=s=>document.getElementById(s),screenCtx=$('screen').getContext('2d',{alpha:false});
