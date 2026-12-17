@@ -117,6 +117,7 @@ select option{background:var(--panel)}.muted{color:var(--fade);font-size:13px;fo
 <div class="meta" id="footer2" hidden>
  <details><summary>전투 시간과 배치 기준</summary>
  <p>20번 전투의 디버프와 좌표를 바탕으로 재구성했습니다. 작은 알은 보호막이 사라진 위치, 큰알은 운반 디버프가 생길 때의 위치, 깨는 알은 피해가 들어간 위치입니다. 이동 경로와 바닥은 연습용 예시입니다.</p>
+ <p>고무줄 원은 대상자가 디버프를 받은 자리에 고정됩니다. 해제 반경은 20번 전투에서 걸어서 끊은 세 명의 이동 거리로 추정한 약 15야드입니다. 여섯 명의 이탈 시점은 같은 공대 콜에 맞췄습니다.</p>
  <p>전투 시작 기준으로 큰알 들기 4:13, 넣기 4:28에 맞춘 예시입니다. 실전에서는 공대 콜을 따르세요. 심장이 열리는 4:54에 맞춰 4:34 블러드, 4:44 물약을 표시했습니다.</p></details>
  <div class="footerlinks"><a href="https://ko.warcraftlogs.com/reports/mbBxNZYavKdwLXJF?fight=20&amp;view=replay" target="_blank" rel="noreferrer">20번 전투 리플레이 ↗</a><a href="https://raidplan.io/plan/838vjr4gpfzuxh9u" target="_blank" rel="noreferrer">레이드플랜 ↗</a></div>
 </div>
@@ -685,20 +686,21 @@ function render(sc,v,focus=-1){const c=cases[sc],t=modelTime(c,v);g.lineCap='rou
 const P2=(()=>{
 const start=174,end=314.47,open=294.445,breakAt=215.5,pick=253,deposit=268;
 const chapters=[
- [174,'감시관 유도'],[183.37,'잉태 알 파괴'],[197,'송곳니와 보호막'],[208.2,'빈자리 마무리'],[212.5,'고무줄 동시 해제'],[220.1,'작은 알 운반'],[237,'아래쪽 합류'],[250,'큰알 들기 3초 전'],[254.4,'남은 알 파괴'],[265,'큰알 넣기 3초 전'],[268,'징표와 주시 차단'],[274.445,'블러드와 첫 차단'],[279,'관문으로 복귀'],[284.445,'물약과 탱커 교차'],[294.445,'맹독심장 집중']
+ [174,'감시관 유도'],[183.37,'잉태 알 파괴'],[197.069,'고무줄 시작점'],[208.2,'빈자리 마무리'],[212.5,'고무줄 동시 해제'],[220.1,'탱커 첫 알 운반'],[237,'아래쪽 합류'],[250,'큰알 들기 3초 전'],[254.4,'남은 알 파괴'],[265,'큰알 넣기 3초 전'],[268,'징표와 주시 차단'],[274.445,'블러드와 첫 차단'],[279,'관문으로 복귀'],[284.445,'물약과 탱커 교차'],[294.445,'맹독심장 집중']
 ];
 const tips=[
  [174,'입구로 당기기','양쪽 탱커는 넘어온 관문 쪽으로 감시관을 당겨 암흑 탈피를 유도합니다.'],
  [179,'암흑 탈피 따라가기','감시관이 순간이동하면 위쪽 알 무리로 따라갑니다.'],
  [183.37,'꿈틀거리는 잉태','감시관을 붙이고 붉게 표시된 알부터 깹니다. 왼쪽 3개, 오른쪽 2개입니다.'],
  [191,'알이 많은 곳으로','남은 잉태 알을 마저 깨고, 감시관을 위쪽 알 무리로 옮겨 보호막을 벗깁니다.'],
- [197,'고무줄 유지','움켜쥐는 송곳니는 양쪽 3명씩, 총 6명입니다. 바로 끊지 말고 카운트를 기다립니다.'],
- [203,'바닥을 피해 한쪽으로','고무줄 거리를 유지하며 바닥을 피합니다. 감시관은 마지막 보호막까지 벗기고 이동합니다.'],
- [208.2,'빈자리로 모이기','알이 없는 쪽으로 감시관을 빼고 모두 함께 이동합니다. 마무리할 때 알을 밟지 마세요.'],
- [212.5,'생존기 준비','양쪽 6명이 동시에 생존기를 올리고 콜에 맞춰 고무줄을 끊습니다.'],
- [215.5,'여섯 명 동시 해제','감시관이 먼저 죽어도 알을 집지 마세요. 역병의 핏줄이 끝나고 힐이 안정될 때까지 기다립니다.'],
- [218,'알 밖에서 회복','역병의 핏줄이 사라지고 체력이 회복된 뒤 지정한 알로 이동합니다.'],
- [220.1,'가까운 알부터 출발','1조 7개, 2조 8개입니다. 가마솥에 가까운 사람부터 출발하고 큰알은 남겨 둡니다.'],
+ [197.069,'내 발밑이 시작점','움켜쥐는 송곳니가 걸린 자리에 내 원이 고정됩니다. 같은 색의 줄과 원을 확인하세요.'],
+ [200.5,'내 원 안에서 이동','감시관이 이동해도 시작점은 그대로입니다. 바닥을 피하며 내 원의 경계로 접근하세요.'],
+ [205.3,'경계 바로 안쪽에서 대기','이제 멈추세요. 줄이 팽팽해져도 카운트가 끝나기 전에는 원 밖으로 나가지 않습니다.'],
+ [208.2,'고무줄 유지 · 빈자리 마무리','대상자는 원 안쪽에서 대기합니다. 탱커와 나머지 공대원은 알이 없는 자리에서 감시관을 마무리합니다.'],
+ [212.5,'카운트 끝에 한 걸음','생존기를 올리고 기다리세요. 콜이 끝나는 순간 양쪽 3명씩, 여섯 명이 함께 원 밖으로 나갑니다.'],
+ [215.5,'동시 해제 · 공대 6중첩','줄 하나당 공대 전체에 역병의 핏줄이 1중첩씩 걸립니다. 감시관이 먼저 죽어도 아직 알을 줍지 마세요.'],
+ [218,'회복 후 탱커부터','도트가 끝나고 힐이 안정될 때까지 대기합니다. 양쪽 탱커가 가마솥에 가장 가까운 알을 준비합니다.'],
+ [220.1,'탱커가 첫 알 운반','양쪽 탱커가 1번 알을 들고 가마솥으로 바로 달립니다. 나머지는 거리를 두고 순서대로 따라갑니다.'],
  [223.8,'간격 유지 · 추월 금지','앞사람이 바닥 때문에 멈출 수 있습니다. 좌우로 엇갈려 달리고 이동기로 앞지르지 마세요.'],
  [230,'가마솥에 차례로 넣기','먼저 도착한 사람은 뒤에 오는 길을 비우고 가마솥에서 나온 유체를 공격합니다.'],
  [237,'유체를 치며 아래로','본대는 유체를 끌고 아래쪽으로 갑니다. 위쪽 큰알 담당 힐러는 혼자 위로 올라갑니다.'],
@@ -736,7 +738,7 @@ const big=[[[56.9,1640.3],[53.5,1462.5]],[[55.1,1639.3],[54.3,1468.1]]].map(a=>a
 const clutches=[[[81.9,1608.9,189.59],[80.4,1612.5,191.9],[76.2,1612.7,195.74],[67.5,1477.7,261.60],[62.6,1478.7,262.70]],[[93.8,1607.7,190.34],[90.3,1615.6,190.05],[68.5,1474.8,259.85],[66.9,1479.5,257.88]]].map(a=>a.map(p=>[...logPoint(p),p[2]]));
 const unshield=[[207.4,202.5,199.3,202.3,201.6,207.2,208.1],[190.5,200.1,200.9,198,198.9,200.2,200,201.4]];
 const unlock=(j,i)=>unshield[j][raw[j].findIndex(p=>p[0]===eggs[j][i][0])];
-const carriers=(j,i)=>{const n=eggs[j].length;return [220.6+i*.61,226.5+i*(10.4/(n-1))]};
+const carriers=(j,i)=>{const n=eggs[j].length;return i===0?[220.6,226]:[220.6+i*.61,226.5+i*(10.4/(n-1))]};
 function carry(j,i,t){
  const [a,b]=carriers(j,i),p=eggs[j][i],z=i%2?1:-1,k=frac(t,a,b),row=j===1&&i<2,first=j===0&&i===0;
  const elbow=first?[99,-44]:row?[94+z*3,-48]:[94+z*3,-48+z*2];
@@ -749,14 +751,43 @@ function warden(j,t){
 }
 const party=(j,t)=>pathAt(t,[[174,76,0],[179,83,-12],[183,91,-44],[186,j?90:84,-51],[191,84,-53],[197,76,-61],[203,74,-64],[206,68,-66],[208.2,68,-66],[212,83,-54],[220.1,83,-54],[224,92,-48],[232,103,-15],[237,105,8],[245,84,49],[251,72,66],[258,72,66],[262.7,72,66],[267,104,17],[274,96,2],[279,81,0]],true);
 const bigPos=(j,i,t)=>{const [x,y]=big[j][i],s=i?1:-1;return pathAt(t,[[253,x,y],...(i?[[255.1,73,84],[257,88,66]]:[]),[258.6,92,54*s],[263,109,24*s],[266.85,109,24*s],[268,111,11*s]])};
+// The three walking breaks in fight 20 measured 15.06, 14.97, 14.98 yd.
+// Activation times are observed. Positions are spaced for this teaching example.
+const fangStart=[197.069,198.288],fangRadius=15,dotEnd=220.035;
+const strands=[
+ {origin:[77,-64],angle:-.80,col:'#ffbf69'},
+ {origin:[85,-53],angle:.01,col:'#efa5ff'},
+ {origin:[92,-44],angle:1.09,col:'#78dfff'}
+];
+const radial=(f,r)=>[f.origin[0]+r*Math.cos(f.angle),f.origin[1]+r*Math.sin(f.angle)];
+function fang(j,i,time){
+ const f=strands[i],start=fangStart[j],r=13.45*ease(frac(time,start+.8,205.3))+
+  1.55*frac(time,breakAt-.40,breakAt)+1.9*frac(time,breakAt,breakAt+.5);
+ const current=radial(f,r),base=party(j,time);
+ const pos=time<start?blend([base[0]+(i-1)*2.4,base[1]+2.4],f.origin,ease(frac(time,192,start-.3))):
+  i===0?pathAt(time,[[216.45,...current],[217.65,79,-69],[218.6,79,-61],[220.1,81,-52]]):
+  blend(current,[81+2*i,-52+i*.8],ease(frac(time,216.45,220.1)));
+ return {start,origin:f.origin,col:f.col,pos,ready:time>=start,live:time>=start&&time<breakAt,
+         edge:radial(f,fangRadius),beyond:radial(f,fangRadius+3.3)};
+}
+function firstTank(j,time){
+ const w=warden(j,time),[a,b]=carriers(j,0),egg=eggs[j][0];
+ if(time<179+j*.8)return [w[0]-6,w[1]];
+ if(time<183.5)return blend([82,-13],[w[0]+4,w[1]+3.5],frac(time,179+j*.8,183.5));
+ if(time<215.5)return [w[0]+4,w[1]+3.5];
+ if(time<a)return pathAt(time,[[215.5,84,-58.5],[218,84,-58.5],[220.1,egg[0]-1.7,egg[1]+3.55],[a,...egg]]);
+ if(time<=b)return carry(j,0,time);
+ return pathAt(time,[[b,...carry(j,0,b)],[227.8,98,-6],[231,98,3],[234,101,6],[237,105,5]],true);
+}
+const raidDot=time=>time>=breakAt&&time<dotEnd;
 const markCols=['#ffdf64','#ff9a42','#e89aff','#76efac'],hues=['#57e5d0','#8fb2ff'];
 const pulse=t=>.5+.5*Math.sin(4*t);
 const timing=t=>{
  for(const [a,name] of [[breakAt,'생존기 · 동시 해제'],[pick,'큰알 들기'],[deposit,'큰알 넣기'],[open-20,'블러드'],[open-10,'물약'],[open,'심장 개방']]){
-  if(t>=a-3&&t<a+1.5)return [name,t<a?Math.ceil(a-t):'지금']
+  if(t>=a-3&&t<a+1.5)return [a===breakAt&&t>=a?'6명 동시 해제':name,t<a?Math.ceil(a-t):a===breakAt?'완료':'지금']
  }
  if(t>=open&&t<end-.03)return ['심장 종료까지',Math.ceil(end-t)+'초'];
- if(t>=215.5&&t<220.1)return ['역병의 핏줄',Math.ceil(220.1-t)+'초'];
+ if(raidDot(t))return ['역병의 핏줄',Math.ceil(dotEnd-t)+'초'];
  return null;
 };
 /* CAMERA */
@@ -836,7 +867,16 @@ function eggsOnMap(j){
  if(t<237)eggs[j].forEach((p,i)=>{
   const [a,b]=carriers(j,i);
   if(t<a)egg(p,t<unlock(j,i)?'shield':'small',0,t>=208?i+1:0);
-  else if(t<b){route(Array.from({length:7},(_,k)=>carry(j,i,Math.max(a,t-1.1+k*1.1/6))),hues[j]+'af',3.2,false);const cp=carry(j,i,t);circ(pt(cp),clamp(z*2.07,10,22),null,hues[j],2);egg(cp,'carry',0,i+1)}
+  else if(t<b){
+   route(Array.from({length:7},(_,k)=>carry(j,i,Math.max(a,t-1.1+k*1.1/6))),hues[j]+'af',3.2,false);
+   const cp=carry(j,i,t);
+   if(i===0){
+    const r=clamp(z*1.47,11,16),[x,y]=pt(cp);
+    circ([x,y],r*1.85,'#112e32','#8bf4b2',2.6);
+    unit(cp,j,'tank',r);
+    g.beginPath();g.ellipse(x+r*1.29*mirror,y+r*.92,r*.47,r*.6,0,0,6.29);paint('#a0ffb4','#0d3029',1.7)
+   }else{circ(pt(cp),clamp(z*2.07,10,22),null,hues[j],2);egg(cp,'carry',0,i+1)}
+  }
   else splash(carry(j,i,b),t-b,'#bbffbe')
  });
  for(const [x,y,d] of clutches[j]){
@@ -846,7 +886,7 @@ function eggsOnMap(j){
  if(t<268)big[j].forEach((p,i)=>{const q=bigPos(j,i,t);if(t>253){route([bigPos(j,i,Math.max(t-1.6,253)),q],hues[j],4,false);circ(pt(q),clamp(4.2*z,19,29),null,hues[j],2.8)}egg(q,'big');if(t>=253&&t<268&&i===0){const [x,y]=pt(q);label('힐러',[x+(j?1:-1)*56,y],'#bdf4d1',18)}})
 }
 function hazards(j){
- for(const [a,points] of [[203,[[80,-68],[76,-58]]],[223.8,[[104,-51],[94,-28]]],[243.65,[[99,54],[93,61]]],[263.86,[[113,40],[120,-26]]]]){
+ for(const [a,points] of [[203,[[74,-54],[104,-41]]],[223.8,[[104,-51],[94,-28]]],[243.65,[[99,54],[93,61]]],[263.86,[[113,40],[120,-26]]]]){
  if(t<a||t>a+6)continue;for(const p of points){const k=frac(t,a,a+2),r=4.4*z;circ(pt(p),r,'#f488643a','#ff9669',1.7);circ(pt(p),r*k,'#ee7e513e');arc(pt(p),r,-1.57,-1.57+Math.PI*2*k,'#ffbb75',2.2)}}
 }
 function enemies(j){
@@ -861,36 +901,68 @@ function enemies(j){
   const n=eggs[j].filter((p,i)=>carriers(j,i)[1]<=t).length;
   for(let i=0;i<n;i++){
    const born=carriers(j,i)[1],age=t-born;if(t>247+i*2.1)continue;
-   const a=i*2.4+t*.42,base=party(j,t),q=blend([111,0],[base[0]+5*Math.cos(a),base[1]+5*Math.sin(a)],frac(age,0,3.5));
+   const a=i*2.4+t*.42,base=t<237?firstTank(j,t):party(j,t),q=blend([111,0],[base[0]+5*Math.cos(a),base[1]+5*Math.sin(a)],frac(age,0,3.5));
    creature(q,8,'#ff9996')
   }
   for(const [x,y,d] of clutches[j])if(y>0&&t>d&&t<d+3.5)creature(blend([x,y],party(j,t),frac(t,d,d+4)),9,'#ff9996')
  }
 }
+function fangCircles(j){
+ if(t<fangStart[j]||t>=breakAt+.55)return;
+ for(let i=0;i<3;i++){
+  const f=fang(j,i,t),o=pt(f.origin),e=pt(f.edge),r=fangRadius*z,angle=Math.atan2(e[1]-o[1],e[0]-o[0]);
+  g.save();g.globalAlpha=1-frac(t,breakAt,breakAt+.55);
+  g.setLineDash([7,6]);circ(o,r,f.col+'08',f.col+'ad',clamp(z*.21,1.4,2.5));g.setLineDash([]);
+  arc(o,r,angle-.31,angle+.31,f.col,clamp(z*.42,2.3,5));
+  if(t<breakAt){line(o,e,f.col+'65',2,[4,6]);circ(o,clamp(.8*z,5,8),'#0c1724',f.col,2.4);circ(o,2.5,f.col)}
+  g.restore()
+ }
+}
+function fangActors(j){
+ for(let i=0;i<3;i++){
+  const f=fang(j,i,t),o=pt(f.origin),u=pt(f.pos),r=clamp(z*1.06,7,12);
+  if(!f.ready){unit(f.pos,j,'',clamp(z*.92,5,8));continue}
+  if(f.live){
+   line(o,u,'#091729',5);line(o,u,f.col,3);
+   if(t>=212.5){
+    const a=pt(f.edge),v=pt(f.beyond);
+    const w=Math.atan2(v[1]-a[1],v[0]-a[0]);
+    const delta=2.8+1.5*pulse(t*1.8);
+    const tip=[v[0]+Math.cos(w)*delta,v[1]+Math.sin(w)*delta];
+    for(const hand of [-1,1])line(tip,[tip[0]-12*Math.cos(w+hand*.65),tip[1]-12*Math.sin(w+hand*.65)],f.col,3.6)
+   }
+   if(t>=214.35)circ(u,r+6,'#bffaff22','#eaffff',2.8);
+   circ(u,r,f.col,'#0a1720',2.8);circ(u,r*.36,'#0e2430')
+  }else{
+   splash(f.edge,t-breakAt,f.col);unit(f.pos,j,'',r*.86,t<216.6);
+   dotRing(f.pos,r+4)
+  }
+ }
+}
+function dotRing(p,r){
+ if(!raidDot(t))return;
+ arc(pt(p),r,-1.57,-1.57+6.28*(1-frac(t,breakAt,dotEnd)),'#ff8274',2.8)
+}
 function partyMove(j){
- const base=party(j,t),dir=j?1:-1;
+ const base=party(j,t);
  if(t<220.1){
-  const tank=warden(j,t),q=t<179+j*.8?[tank[0]-6,tank[1]]:t<183.5?blend([82,-13],[tank[0]+4,tank[1]+3.5],frac(t,179+j*.8,183.5)):[tank[0]+4,tank[1]+3.5];
+  const tank=warden(j,t),q=firstTank(j,t);
   if(t>=179&&t<183.4)route([base,[j?94:84,-50]],hues[j],3);
   if(t>=191&&t<197)route([tank,[72,-80]],'#e9abff',3);
   if(t>=208.2&&t<211.4)route([tank,[80,-62]],'#e9abff',3);
   if(t<179)route([warden(j,t),[77,-1]],hues[j]);
   if(t>183.4&&t<195.75){const live=clutches[j].filter(p=>p[1]<0&&p[2]>t);if(live.length)line(pt(base),pt(live[0]),'#ffd9aeaa',2.2,[4,6])}
-  if(t<197)for(let i=0;i<6;i++)unit([base[0]+(i%3-1)*2.4,base[1]+Math.floor(i/3)*2.4],j,'',clamp(z*.92,5,8));
-  if(t>=197&&t<220.1){
-   const k=ease(frac(t,214.6,215.5));
-   for(let i=-1;i<=1;i++){
-    const u=[base[0]+3.6*i+(7+i)*k,base[1]+1.3*Math.abs(i)+k*(8-i*2.2)];
-    const v=[base[0]+3*i,base[1]-2.7];unit(v,j,'',7);
-    if(t<215.5)line(pt(u),pt(warden(j,t)),'#ffb388',3.5,[7,4]);unit(u,j,'',9,t>=214.35&&t<216.7);
-    if(t>=215.5)arc(pt(u),15,-1.57,-1.57+6.28*(1-frac(t,215.5,220.1)),'#ff8f72',2.6);
-   }
+  for(let i=0;i<3;i++){
+   const v=[base[0]+(i-1)*2.55-3.7*ease(frac(t,192,196.5))*(1-ease(frac(t,199,202))),base[1]-.85];
+   unit(v,j,'',clamp(z*.86,5,8));dotRing(v,11)
   }
-  unit(q,j,'tank',clamp(z*1.5,11,16));
+  fangActors(j);
+  unit(q,j,'tank',clamp(z*1.5,11,16));dotRing(q,24);
  }else if(t<237){
-  eggs[j].forEach((p,i)=>{const [a,b]=carriers(j,i);if(t<a){const u=blend([83+(i%3-1)*2,-55+Math.floor(i/3)*2],p,ease(frac(t,220.03,a)));unit(u,j,'',6)}else if(t>b)unit(blend(carry(j,i,b),[97+i%3*2,4+Math.floor(i/3)*2],frac(t,b,b+2)),j,'',6)});
-  unit(base,j,'tank',11);
-  if(t<231)route([[87,-60],[103,-43],[111,-16]],'#d5fdb49e',2.7)
+  eggs[j].forEach((p,i)=>{if(i===0)return;const [a,b]=carriers(j,i);if(t<a){const u=blend([83+(i%3-1)*2,-55+Math.floor(i/3)*2],p,ease(frac(t,220.1,a)));unit(u,j,'',6)}else if(t>b)unit(blend(carry(j,i,b),[97+i%3*2,4+Math.floor(i/3)*2],frac(t,b,b+2)),j,'',6)});
+  const [a,b]=carriers(j,0);
+  if(t<a||t>=b)unit(firstTank(j,t),j,'tank',clamp(1.55*z,12,16));
+  if(t<226)route(Array.from({length:9},(_,n)=>firstTank(j,t+(226-t)*n/8)),'#d5fdb49e',2.7)
  }else if(t<279.08){
   if(t<250){route([[103,12],[94,39],[74,63]],hues[j]+'b3');route([[106,-15],[94,-48],[62,-83]],'#90edb9aa')}
   if(t>=253&&t<264)for(const i of [0,1])route(Array.from({length:8},(_,n)=>bigPos(j,i,Math.min(t+n*.5,265))),'#ffd381b8');
@@ -924,7 +996,10 @@ function markedPair(j,points,origin){
 function outside(j){
  floor(platform);pot();gate([74,0],t<179||t>273);
  if(t>=281)return;
- hazards(j);enemies(j);partyMove(j);eggsOnMap(j);
+ hazards(j);fangCircles(j);enemies(j);partyMove(j);eggsOnMap(j);
+ if(t>=218&&t<carriers(j,0)[0]){
+  const p=eggs[j][0];circ(pt(p),clamp(z*2.2,11,22)+2*pulse(t*2),null,'#c3ffba',2.3)
+ }
  if(t>=268&&t<280.2){
   const phase=ease(frac(t,274,280.2));
   const pair=[-1,1].map(i=>[mix(106,77,phase),mix(14,5,phase)*i]);
@@ -1024,7 +1099,8 @@ function render(ctx,time,view='auto'){
    if(one&&sideZoom>.3&&j!==(view==='right'?1:0))continue;
    let caption=(j?'2조  ·  우측':'1조  ·  좌측');
    if(t>=183.37&&t<196)caption+='   /   잉태 '+clutches[j].filter(p=>p[1]<0&&p[2]>t).length;
-   else if(t>=197&&t<215.5)caption+='   /   고무줄 3명';
+   else if(t>=fangStart[j]&&t<breakAt)caption+='   /   고무줄 3명';
+   else if(raidDot(t))caption+='   /   3명 해제';
    else if(t>=215.5&&t<237)caption+='   /   투입 '+eggs[j].filter((p,i)=>t>=carriers(j,i)[1]).length+' / '+eggs[j].length;
    else if(t>=253&&t<265)caption+='   /   아래 알 '+clutches[j].filter(p=>p[1]>0&&p[2]>t).length;
    label(caption,[j?1012:188,44],hues[j],23)
@@ -1041,12 +1117,15 @@ function render(ctx,time,view='auto'){
  }
  if(t>=179&&t<181.5)label('암흑 탈피',[600,816],'#edb5ff',23);
  if(t>=183.37&&t<191)label('붉은 알 먼저 파괴',[600,840],'#ffb0a5',22);
- if(t>=197&&t<208.2)label('보호막 해제   '+eggs.flatMap((a,j)=>a.map((_,i)=>unlock(j,i))).filter(s=>s<=t).length+' / 15',[600,840],'#bcf8d3',22);
+ if(t>=fangStart[0]&&t<205.3)label('시작점 고정   ·   반경 약 15야드',[600,838],'#ffe0ad',24);
+ if(t>=205.3&&t<breakAt)label('경계 안쪽 대기   ·   콜에 맞춰 이탈',[600,838],'#ffe0ad',24);
+ if(raidDot(t))label('공대 전체   ·   역병의 핏줄 6중첩',[600,838],'#ffa698',25);
+ if(t>=220.1&&t<226)label('탱커가 1번 알부터 운반',[600,838],'#b5fecd',24);
  if(t>=268&&t<274.45)label('징표 확인  ·  주시 설정',[600,818],'#fbd99a',22);
  if(t>=279&&t<282.2)label('관문 이동',[600,827],'#d8b6ff',24);
  g.restore()
 }
-return {start,end,open,chapters,cue,timing,render,eggs,big,bigPos,clutches,carry,carriers,unlock,pack,tankPos,party,platform};
+return {start,end,open,fangStart,fangRadius,fang,breakAt,raidDot,dotEnd,firstTank,chapters,cue,timing,render,eggs,big,bigPos,clutches,carry,carriers,unlock,pack,tankPos,party,platform};
 })();
 
 const $=s=>document.getElementById(s),screenCtx=$('screen').getContext('2d',{alpha:false});
@@ -1097,6 +1176,8 @@ function controls(){
 function legend(key){
  if(key===legendKey)return;legendKey=key;
  const items=key==='p1'?[['zone',green,'알 보유'],['wave',green,'날개 파도'],['wave',sea,'꼬리 파도'],['wave','#ffb384','분신·뒷파도'],['◆','#b9a0ff','흉물']]:
+ key==='fang'?[['zone','#efc278','개인 경계'],['⊙','#ffbf69','시작점'],['wave','#e4a2f5','고무줄'],['T','#a7ebed','탱커']]:
+ key==='first'?[['T','#a7ebed','탱커'],['zone','#8bf4b2','알 보유'],['oval','#8bf4b2','작은 알'],['dot','#ff9669','피할 바닥']]:
  key==='heart'?[['★','#ffdf64','별'],['●','#ff9a42','동그라미'],['◆','#e89aff','다이아'],['▼','#76efac','역삼'],['T','#91defd','탱커']]:
  [['dot','#57e5d0','1조'],['dot','#8fb2ff','2조'],['zone','#9db3c5','보호막'],['oval','#8bf4b2','작은 알'],['×','#ff867a','깨는 알'],['oval','#ffcb61','큰알']];
  $('legend').innerHTML=items.map(([i,c,n])=>'<span><i aria-hidden="true" class="'+(i.length>1?i:'')+'" style="--ic:'+c+'">'+(i.length===1?i:'')+'</i>'+n+'</span>').join('');
@@ -1120,7 +1201,7 @@ function update(){
  setText('now',p2?'2단계  ·  '+(elapsed<279?'양쪽 플랫폼':'중앙 플랫폼'):'1단계  ·  '+(c.stage===1?'잠수 전':'재등장 후'));
  setText('clock',pad(elapsed));
  setText('viewLabel',p2?(elapsed<279?'1조 7개  ·  2조 8개':'맹독심장  ·  9시'):'알 보유  '+roles.filter((_,i)=>carrying(c,i,t)).length+' / 8');
- legend(!p2?'p1':elapsed<268?'p2':'heart');
+ legend(!p2?'p1':elapsed>=P2.fangStart[0]&&elapsed<P2.breakAt?'fang':elapsed>=218&&elapsed<237?'first':elapsed<268?'p2':'heart');
  const end=endAt();$('time').value=elapsed;$('time').style.setProperty('--progress',(elapsed-startAt())/(end-startAt())*100+'%');
  setText('stamp',pad(elapsed)+' / '+pad(end));$('time').setAttribute('aria-valuetext',pad(elapsed));
  const button=playing?'일시정지':elapsed>=end?'다시 재생':'재생';
