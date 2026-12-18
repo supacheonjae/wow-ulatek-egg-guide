@@ -154,7 +154,7 @@ header .actions{margin-left:auto}
 <div class="meta" id="footer1"><span>울라텍을 바라본 방향 기준 · 스페이스바로 재생과 정지</span><div class="footerlinks"><a href="./seats.png">꼬리 6시 기준 8인 배치도 ↗</a></div></div>
 <div class="meta" id="footer2" hidden>
  <details><summary>전투 시간과 배치 기준</summary>
- <p>20번 전투의 디버프와 좌표를 바탕으로 재구성했습니다. 작은 알은 보호막이 사라진 위치, 큰알은 운반 디버프가 생길 때의 위치, 깨는 알은 피해가 들어간 위치입니다. 양쪽 관문 진입은 20명의 관문 디버프 시각을 기준으로 그렸습니다. 이동 경로와 바닥은 연습용 예시입니다.</p>
+ <p>20번 전투의 디버프와 좌표를 바탕으로 재구성했습니다. 작은 알은 보호막이 사라진 위치, 큰알은 운반 디버프가 생길 때의 위치, 깨는 알은 피해가 들어간 위치입니다. 양쪽 관문 진입은 20명의 관문 디버프 시각을 기준으로 그렸습니다. 이동 경로와 바닥은 연습용 예시입니다. 파멸비늘은 큰알 투입 후 한 바퀴 반을 돌고, 징표는 등장 0.6초 뒤에 붙도록 표현했습니다.</p>
  <p>고무줄 원은 대상자가 디버프를 받은 자리에 고정됩니다. 해제 반경은 20번 전투에서 걸어서 끊은 세 명의 이동 거리로 추정한 약 15야드입니다. 여섯 명의 이탈 시점은 같은 공대 콜에 맞췄습니다.</p>
  <p>전투 시작 기준으로 큰알 들기 4:13, 넣기 4:28에 맞춘 예시입니다. 실전에서는 공대 콜을 따르세요. 심장이 열리는 4:54에 맞춰 4:34 블러드, 4:44 물약을 표시했습니다.</p></details>
  <div class="footerlinks"><a href="https://ko.warcraftlogs.com/reports/mbBxNZYavKdwLXJF?fight=20&amp;view=replay" target="_blank" rel="noreferrer">20번 전투 리플레이 ↗</a><a href="https://raidplan.io/plan/838vjr4gpfzuxh9u" target="_blank" rel="noreferrer">레이드플랜 ↗</a></div>
@@ -162,6 +162,7 @@ header .actions{margin-left:auto}
 <div class="meta" id="footer3" hidden>
  <details><summary>주요 시각과 로그 비교</summary>
  <p>20번 전투의 첫 울라텍을 12시로 돌려 고정했습니다. 전투 시계는 풀 기준입니다. 알 낙하와 죽손, 소킹, 파도 시전, 차단과 붕괴는 로그 시각에 맞췄습니다. 단상 경계와 파도 틈, 넉백 거리, 개인 동선은 연습용으로 단순화했습니다.</p>
+ <p>네 단상이 남아 있을 때 2번 죽기는 12시에서 6시 알의 낙하 표시를 기다립니다. 첫 번째는 왼쪽에 떨어져 9시, 두 번째는 오른쪽에 떨어져 3시를 경유하는 연습 예시입니다. 두 번 모두 6시 알에 넉백을 쓰지 않습니다. 로그에서는 두 번 모두 3시에서 당겼습니다.</p>
  <p>흰 점선은 정화 만료 시점에 가장 가까운 로그 좌표입니다. 1차는 세 명, 2차는 다섯 명, 3차는 세 명입니다. 그림은 매회 지정된 세 명만 들어가고, 두 대상자가 좌측에 겹치도록 조정했습니다. 정화 방향은 12·4·8시를 가정했으므로 실전에서는 자기 화살표를 먼저 확인하세요.</p>
  <div class="checks3">
  <h3>뱀의 물어뜯기와 불안정한 정화</h3>
@@ -751,7 +752,7 @@ function render(sc,v,focus=-1){const c=cases[sc],t=modelTime(c,v);g.lineCap='rou
 const P2=(()=>{
 const start=170,end=314.47,open=294.445,breakAt=215.5,pick=253,deposit=268;
 const chapters=[
- [170,'양쪽 관문 진입'],[174.9,'감시관 유도'],[183.37,'잉태 알 파괴'],[197.069,'고무줄 시작점'],[208.2,'빈자리 마무리'],[212.5,'고무줄 동시 해제'],[220.1,'탱커 첫 알 운반'],[237,'아래쪽 합류'],[250,'큰알 들기 3초 전'],[254.4,'남은 알 파괴'],[265,'큰알 넣기 3초 전'],[268,'징표와 주시 차단'],[274.445,'블러드와 첫 차단'],[279,'관문으로 복귀'],[284.445,'물약과 탱커 교차'],[294.445,'맹독심장 집중']
+ [170,'양쪽 관문 진입'],[174.9,'감시관 유도'],[183.37,'잉태 알 파괴'],[197.069,'고무줄 시작점'],[208.2,'빈자리 마무리'],[212.5,'고무줄 동시 해제'],[220.1,'탱커 첫 알 운반'],[237,'아래쪽 합류'],[250,'큰알 들기 3초 전'],[254.4,'남은 알 파괴'],[265,'큰알 넣기 3초 전'],[268,'파멸비늘 등장과 징표'],[274.445,'블러드와 첫 차단'],[279,'관문으로 복귀'],[284.445,'물약과 탱커 교차'],[294.445,'맹독심장 집중']
 ];
 const tips=[
  [170,'조별 관문 진입','1조는 왼쪽, 2조는 오른쪽 관문을 탑니다. 탱커는 건너가자마자 감시관을 도발합니다.'],
@@ -776,10 +777,11 @@ const tips=[
  [254.4,'아래쪽 알부터 파괴','보호막이 풀린 알을 양쪽 2개씩 먼저 깹니다. 새로 나온 유체는 기존 유체와 함께 처리합니다.'],
  [262.75,'가마솥으로 복귀','딜러는 가마솥으로 합류합니다. 큰알 담당은 투입 범위 바깥에서 대기합니다.'],
  [265,'큰알 투입 준비','위아래 운반자 4명 모두 카운트가 끝날 때 동시에 넣습니다.'],
- [268,'징표별 주시 차단','파멸비늘 네 마리의 별·동그라미·다이아·역삼 징표를 확인하고 자기 대상을 주시합니다.'],
+ [deposit,'파멸비늘 등장','큰알을 넣으면 파멸비늘이 가마솥에서 나와 한 바퀴 반 돕니다. 징표가 뜨면 내 대상을 찾으세요.'],
+ [deposit+.6,'징표별 주시 차단','파멸비늘 네 마리의 별·동그라미·다이아·역삼 징표를 확인하고 자기 대상을 주시합니다.'],
  [274.445,'블러드 · 첫 차단','심장 20초 전 블러드를 씁니다. 담당 징표의 첫 시전을 차단한 뒤 관문을 탑니다.'],
- [279,'관문으로 중앙 복귀','첫 차단이 끝나면 중앙으로 건너갑니다. 탱커는 울라텍을 보고 양쪽 모서리로 나뉩니다.'],
- [284.445,'물약 · 양쪽 모서리','심장 10초 전 물약을 씁니다. 탱커는 브레스를 바깥으로 돌리고 서로의 정면을 피합니다.'],
+ [279,'관문으로 중앙 복귀','첫 차단 후 관문을 탑니다. 1조 탱커는 9시 울라텍을 보고 오른쪽으로 조금만 이동합니다.'],
+ [284.445,'물약 · 브레스 분리','심장 10초 전 물약을 씁니다. 1조는 관문 옆에서, 2조는 반대쪽에서 브레스를 바깥으로 돌립니다.'],
  [288.5,'탱커 교차 이동','두 탱커가 반대편으로 엇갈려 이동합니다. 파멸비늘 네 마리를 9시 변 한가운데에 붙입니다.'],
  [292,'9시 끝에 밀착','두 무리를 심장에 바짝 붙이고 브레스를 위아래로 나눕니다. 딜러는 주시 차단을 이어갑니다.'],
  [294.445,'맹독심장 집중 공격','심장을 주 대상으로 잡고 파멸비늘까지 함께 맞힙니다. 담당 징표를 차단할 수 있는 거리에서 딜하세요.'],
@@ -815,7 +817,7 @@ function warden(j,t){
  const first=j?[93.8,-55]:[81.9,-56.2],from=j?[87,-9]:[87,-4];
  return pathAt(t,[[174.85,j?99:92,-4],[178,...from],[179+j*.8,...from],[179.04+j*.8,...first],[184,...first],[189,j?89:86,-59],[195,j?69:75,-66],[199,72,-80],[205,72,-80],[208.2,72,-80],[211.8,77.5,-58],[218,77.5,-58]],true);
 }
-const party=(j,t)=>pathAt(t,[[174,76,0],[179,83,-12],[183,91,-44],[186,j?90:84,-51],[191,84,-53],[197,76,-61],[203,74,-64],[206,68,-66],[208.2,68,-66],[212,83,-54],[220.1,83,-54],[224,92,-48],[232,103,-15],[237,105,8],[245,84,49],[251,72,66],[258,72,66],[262.7,72,66],[267,104,17],[274,96,2],[279,81,0]],true);
+const party=(j,t)=>pathAt(t,[[174,76,0],[179,83,-12],[183,91,-44],[186,j?90:84,-51],[191,84,-53],[197,76,-61],[203,74,-64],[206,68,-66],[208.2,68,-66],[212,83,-54],[220.1,83,-54],[224,92,-48],[232,103,-15],[237,105,8],[245,84,49],[251,72,66],[258,72,66],[262.7,72,66],[267,94,17],[270,88,8],[272.5,89,4],[274,96,2],[279,81,0]],true);
 const bigPos=(j,i,t)=>{const [x,y]=big[j][i],s=i?1:-1;return pathAt(t,[[253,x,y],...(i?[[255.1,73,84],[257,88,66]]:[]),[258.6,92,54*s],[263,109,24*s],[266.85,109,24*s],[268,111,11*s]])};
 // The three walking breaks in fight 20 measured 15.06, 14.97, 14.98 yd.
 // Activation times are observed. Positions are spaced for this teaching example.
@@ -924,7 +926,7 @@ function pot(){
  const p=pt([111,0]),r=z*11.5;circ(p,r+4,'#112129','#537682',2);
  circ(p,r-2,'#172e2c','#8cb792',2);circ(p,r*.74,'#234b3d','#85d89f',2);aura(p,r*.78,'#87de7077');
  for(let i=0;i<8;i++){const a=i*2.4+t*.5;circ([p[0]+Math.cos(a)*r*.5,p[1]+Math.sin(a)*r*.5],2+2*pulse(t*.7+i),'#b7ee9d99')}
- const r1=pt([111,0]);txt('가마솥',...r1,clamp(3*z,17,23),'#d8ffd0',770)
+ if(t<deposit||t>deposit+.6)txt('가마솥',...p,clamp(3*z,17,23),'#d8ffd0',770)
 }
 function gate(p,on){
  const [x,y]=pt(p);const a=clamp(2.9*z,12,21);g.beginPath();g.ellipse(x,y,a*.65,a,0,0,Math.PI*2);paint('#271e46',on?'#d5afff':'#9384b2',2.4);circ([x,y],a*.37,'#ceb2ff77')
@@ -1090,6 +1092,44 @@ function mark(p,id,r){
  else {const n=id===0?10:id===2?4:3;poly(Array.from({length:n},(_,i)=>{const a=Math.PI*(id===3?.5:-.5)+2*Math.PI*i/n,s=r*(id===0&&i%2?.4:.88);return [x+Math.cos(a)*s,y+Math.sin(a)*s]}),c)}
 }
 const interrupt=[[276.511,277.784,277.896,278.928],[292.163,293.277,294.896,295.153],[308.35,309.66,310.55,311.1]];
+// The two hatchlings start together inside the pot. The half-beat mark delay
+// and orbit are illustrative; the first casts still follow the combat clock.
+const markAt=deposit+.6,orbitEnd=deposit+3.96,settleAt=deposit+4.52;
+function hatch(i,time){
+ const side=i?1:-1,exit=ease(frac(time,deposit,deposit+.44));
+ const spin=frac(time,deposit+.36,orbitEnd);
+ // A short acceleration and deceleration, with a steady angular speed in between.
+ const ramp=.12,k=(spin<ramp?spin*spin/(2*ramp):spin>1-ramp?1-ramp-(1-spin)**2/(2*ramp):spin-ramp/2)/(1-ramp);
+ const angle=side*Math.PI/2+Math.PI+3*Math.PI*k;
+ const radius=14.75*exit,settle=ease(frac(time,orbitEnd,settleAt));
+ const p=blend([111+radius*Math.cos(angle),radius*Math.sin(angle)],[106,14*side],settle);
+ const follow=ease(frac(time,274,280.2));
+ return {p:blend(p,[77,5*side],follow),angle,exit,settle,badge:ease(frac(time,markAt,markAt+.18))};
+}
+function hatchPair(j){
+ const age=t-deposit;
+ if(age<1.2)splash([111,0],age,'#ffdf72');
+ const r=clamp(z*1.57,13.5,18);
+ for(const i of [0,1]){
+  const {p,exit,settle,badge}=hatch(i,t);
+  const id=j*2+i,body=clamp(z*1.85,11,16),col='#ffad83';
+  // The wake is sampled from the same orbit as the body, even while scrubbing.
+  for(let h=9;h>0;h--){
+   const s=t-h*.029;
+   if(s<deposit)continue;
+   line(pt(hatch(i,s).p),pt(hatch(i,s+.029).p),color(col,(1-h/10)*.68*(1-settle)),1+(10-h)*.77)
+  }
+  if(exit>0&&settle<1){
+   g.save();g.globalAlpha*=Math.min(1,exit*2)*(1-settle);
+   creature(p,body*(.47+.53*exit),col);g.restore()
+  }
+  if(badge>0){
+   const above=[p[0],p[1]-(body+r+3)*(1-settle)/z];
+   g.save();g.globalAlpha*=badge;
+   mark(above,id,r*(.65+.35*badge)*(1+.18*Math.sin(Math.PI*badge)));g.restore()
+  }
+ }
+}
 function markedPair(j,points,origin){
  for(const i of [0,1]){
   const id=j*2+i,p=points[i],r=clamp(z*1.57,13.5,18);
@@ -1109,22 +1149,24 @@ function outside(j){
  if(t>=218&&t<carriers(j,0)[0]){
   const p=eggs[j][0];circ(pt(p),clamp(z*2.2,11,22)+2*pulse(t*2),null,'#c3ffba',2.3)
  }
- if(t>=268&&t<280.2){
-  const phase=ease(frac(t,274,280.2));
-  const pair=[-1,1].map(i=>[mix(106,77,phase),mix(14,5,phase)*i]);
-  markedPair(j,pair,party(j,t));
-  if(t<270)splash([111,0],t-268,'#ffdf72');
+ if(t>=deposit&&t<280.2){
+  if(t<settleAt)hatchPair(j);
+  else markedPair(j,[0,1].map(i=>hatch(i,t).p),party(j,t));
  }
  if(t>=277.9&&t<282)route([[74,0],[33,0]],'#ceacff',3.3)
 }
-const tankPos=(j,t)=>{
- const d=j?1:-1;
- return pathAt(t,[[279,29*d,0],[281,25*d,0],[285,-14,27*d],[288.38,-25,24*d],[289.4,-28,14*d],[290.4,j?-35:-27,0],[292.1,-34,-11*d],[314.5,-34,-11*d]],true);
-};
-const pack=(j,t)=>{
- const d=j?1:-1;
- return pathAt(t,[[280,31*d,0],[281.8,28*d,0],[285.5,-8,22*d],[288.5,-22,19*d],[290.85,-31,3*d],[292.4,-32.3,-2.3*d]],true);
-};
+// On return the western gate is already beside the 9 o'clock boss.
+// Hold north of the gate for the first breath, then use separate crossing lanes.
+const tankPath=[
+ [[279,-29,0],[282.7,-30.5,-13],[288.56,-30.5,-13],[289.4,-28,-8],[290.4,-27,0],[292.1,-34,11]],
+ [[279,29,0],[281,25,0],[285,-14,27],[288.38,-25,24],[289.4,-28,14],[290.4,-35,0],[292.1,-34,-11]]
+];
+const packPath=[
+ [[280,-31,0],[283.42,-27.8,-7.7],[288.72,-27.8,-7.7],[290.85,-31,-3],[292.4,-32.3,2.3]],
+ [[280,31,0],[281.8,28,0],[285.5,-8,22],[288.5,-22,19],[290.85,-31,3],[292.4,-32.3,-2.3]]
+];
+const tankPos=(j,t)=>pathAt(t,tankPath[j],true);
+const pack=(j,t)=>pathAt(t,packPath[j],true);
 function central(){
  floor(medallion,true);
  if(t<284){for(const d of [-1,1])gate([31*d,t<237&&d>0?-2:0],t<180||t>=274);
@@ -1142,17 +1184,21 @@ function central(){
   aura(hp,live?85+8*pulse(t):47,live?'#ff636e66':'#a1938540');
   const [x,y]=hp,r=live?28+pulse(2*t)*5:22;
   g.beginPath();g.moveTo(x,y+.86*r);g.bezierCurveTo(x-2*r,y-.48*r,x-.55*r,y-1.48*r,x,y-.62*r);g.bezierCurveTo(x+.55*r,y-1.48*r,x+2*r,y-.48*r,x,y+.86*r);paint(live?'#ff717d':'#40313c',live?'#ffe5dc':'#a27981',2.2);
-  if(t>285)label(live?'맹독심장':'9시 · 울라텍',[x,y-64],live?'#ffacac':'#f6d398',20)
+  if(t>285)label(live?'맹독심장':'9시 · 울라텍',[x-63,y-64],live?'#ffacac':'#f6d398',20)
  }
  for(const j of [0,1]){
   const d=j?1:-1,a=tankPos(j,t),u=pack(j,t),c=hues[j];
-  if(t>282&&t<292.1){
-   const pts=[a,...[285,287.8,289,290.4,292.1].filter(k=>k>t).map(k=>tankPos(j,k))];
-   route(pts,c+'d9',3.5)
+  if(t>279.2&&t<292.1){
+   const pts=[a];
+   for(const [k,x,y] of tankPath[j]){
+    if(k<=t||(!j&&t<288.38&&k>282.7))continue;
+    if(Math.hypot(pts.at(-1)[0]-x,pts.at(-1)[1]-y)>.3)pts.push([x,y]);
+   }
+   if(pts.length>1)route(pts,c+'d9',3.5)
   }
   const breath=(j?[293.22,311.88]:[288.38,306.6]).find(k=>t>=k-1.45&&t<=k+.45);
   if(breath){
-   const ang=breath<289?-Math.PI*.68:Math.atan2(a[1]-u[1],a[0]-u[0]);
+   const ang=Math.atan2(a[1]-u[1],a[0]-u[0]);
    const points=[pt(u),...Array.from({length:17},(_,i)=>{const v=ang-.46+i*.92/16;return pt([u[0]+18*Math.cos(v),u[1]+18*Math.sin(v)])})];
    poly(points,t>=breath-.22?'#ff956669':'#ff946733','#ff9b73',2);
   }
@@ -1160,9 +1206,9 @@ function central(){
    const pos=pathAt(t,[[279.2,29*d,0],[282,19*d,0],[286,-5,-8*d],[291,-17,-5*d]]);
    for(let i=0;i<9;i++){const x=pos[0]+(i%3-1)*2.55,y=pos[1]+(Math.floor(i/3)-1)*2.5;unit([x,y],j,'',clamp(.77*z,4.8,7.5))}
    if(live)for(const i of [-1,0,1]){const a=pt([pos[0]-3,pos[1]+i*2.5]);const k=(t*1.63+i*.34+j*.18)%1;line(blend(a,hp,clamp(k-.09)),blend(a,hp,k),c,2.8)}
-   if(t>280.2)markedPair(j,[[u[0]-1.95,u[1]],[u[0]+1.95,u[1]]],pos);
+   if(t>=280.2)markedPair(j,[[u[0]-1.95,u[1]],[u[0]+1.95,u[1]]],pos);
    unit(a,j,'tank',clamp(z*1.5,11,17));
-   if(t>=284&&t<293){const p=pt(a);label((j+1)+'조',[p[0]+57,p[1]],c,19)}
+   if(t>=284&&t<289.27){const p=pt(a);label((j+1)+'조',[p[0]+57,p[1]],c,19)}
   }
  }
  if(t>291.7){
@@ -1235,11 +1281,11 @@ function render(ctx,time,view='auto'){
  if(t>=205.3&&t<breakAt)label('본대 쪽 빈자리   ·   주황은 옆으로',[600,838],'#ffe0ad',24);
  if(raidDot(t))label('공대 전체   ·   역병의 핏줄 6중첩',[600,838],'#ffa698',25);
  if(t>=220.1&&t<226)label('탱커가 1번 알부터 운반',[600,838],'#b5fecd',24);
- if(t>=268&&t<274.45)label('징표 확인  ·  주시 설정',[600,818],'#fbd99a',22);
+ if(t>=deposit&&t<274.45)label(t<markAt?'파멸비늘 등장':'징표 확인  ·  주시 설정',[600,818],'#fbd99a',22);
  if(t>=279&&t<282.2)label('관문 이동',[600,827],'#d8b6ff',24);
  g.restore()
 }
-return {start,end,open,gatewayTimes,gateIn,gateOut,gatePoint,clearPatch,fangStart,fangRadius,fang,breakAt,raidDot,dotEnd,firstTank,chapters,cue,timing,render,eggs,big,bigPos,clutches,carry,carriers,unlock,pack,tankPos,party,platform};
+return {start,end,open,deposit,markAt,orbitEnd,settleAt,hatch,interrupt,tankPath,packPath,gatewayTimes,gateIn,gateOut,gatePoint,clearPatch,fangStart,fangRadius,fang,breakAt,raidDot,dotEnd,firstTank,chapters,cue,timing,render,eggs,big,bigPos,clutches,carry,carriers,unlock,pack,tankPos,party,platform};
 })();
 
 // Replay clock = seconds from pull, mbBxNZYavKdwLXJF / 20.
@@ -1253,20 +1299,38 @@ const domeOn=[461.298,493.551],spiritAt=585.733;
 const domeAt=t=>domes.find(([,z],i)=>t>=domeOn[i]&&t<z+.65);
 const entries=[start,...breaks.map(v=>v[1])];
 const stage=t=>entries.findLastIndex(k=>t>=k);
+// The 6 o'clock landing is an exercise. The grip clocks come from fight 20.
+// Decide from the visible landing, not from a preassigned staging platform.
+const southCalls=[
+ {land:382.13,drop:[-15,32],first:384.260,caught:384.92,last:390.624,home:391.29,sideX:25.1,sideY:6.7,homeX:10.5,homeY:-28.4},
+ {land:412.08,drop:[14.8,31.9],first:415.593,caught:416.24,last:420.147,home:420.84,sideX:20.6,sideY:8.6,homeX:9.5,homeY:-26.3}
+].map(v=>{
+ const side=v.drop[0]<0?-1:1,show=v.land-4.1,leave=show+.55,arrive=v.first-.22;
+ const stop=[side*v.sideX,v.sideY],finish=[side*v.homeX,v.homeY],via=side<0?'9시':'3시';
+ return {...v,side,show,leave,arrive,via,choice:side<0?'왼쪽':'오른쪽',stop,finish,
+  shell:[[v.land,...v.drop],[v.first,...v.drop],[v.caught,...stop],[v.last,...stop],[v.home,...finish]],
+  walk:[[leave,0,-32],
+        [leave+(arrive-leave)*.27,side*12.7,-27.4],
+        [leave+(arrive-leave)*.55,side*(side<0?20.8:16),-14.1],
+        [leave+(arrive-leave)*.74,side*(side<0?22.8:16),-5.4],
+        [arrive,...stop],[v.caught,...stop],
+        [v.caught+(v.last-v.caught)*.52,side*19.8,-11.5],[v.last,...finish],[v.home,...finish]]}
+});
+const [firstSouth,nextSouth]=southCalls;
 const cues=[
- [start,'12시 집결 · 죽기 2명','죽기 1번(1탱)은 양옆, 2번(2탱)은 6시 알을 맡습니다. 조드·기원사는 밀어 줄 자리에서 대기하세요.'],
- [377.092,'독사의 부름 · 첫 알 4개','낙하 지점을 비우고 알과 죽기 사이에 독물이 있는지 확인합니다. 3시 알은 그대로 당길 수 있습니다.'],
- [382.13,'9시는 위로, 6시는 오른쪽','9시와 6시만 살짝 밀고, 3시 담당은 밀지 않고 복귀합니다. 알이 독물에 닿으면 살무사가 나옵니다.'],
- [384.105,'양옆 죽손 · 6시는 경유','1번은 9시와 3시 알을 차례로 당깁니다. 2번은 6시 알을 3시로 당기고 12시로 달립니다.'],
- [387.11,'어미의 분노 · 사거리 유지','1탱은 밀려나도 근접 거리를 지킵니다. 2번 죽기는 3시에 둔 알을 한 번 더 당길 준비를 합니다.'],
- [390.624,'마지막 죽손 · 알 집중','2번이 3시의 알을 12시로 당깁니다. 부화하거나 파도에 닿기 전에 알부터 깨고 유체를 모아 잡습니다.'],
+ [start,'12시 대기 · 죽기 2명','죽기 1번은 양옆, 2번은 6시 알을 맡습니다. 2번은 12시에서 낙하 표시를 기다리세요.'],
+ [377.092,'독사의 부름 · 6시 확인','6시 알이 왼쪽이면 9시, 오른쪽이면 3시로 갑니다. 낙하 표시를 보고 출발하세요.'],
+ [382.13,'왼쪽 알 · 9시 경유','9시 알만 위로 밀고 3시 담당은 복귀합니다. 6시 알은 넉백 없이 죽기 2번이 당깁니다.'],
+ [384.105,'죽손 · 6시 → 9시','1번은 양옆 알을 당깁니다. 2번은 6시 알을 9시로 당긴 뒤 12시로 돌아옵니다.'],
+ [387.11,'어미의 분노 · 사거리 유지','1탱은 밀려나도 근접 거리를 지킵니다. 2번 죽기는 9시에 둔 알을 한 번 더 당길 준비를 합니다.'],
+ [390.624,'마지막 죽손 · 알 집중','2번이 9시에 둔 알을 12시로 당깁니다. 부화하거나 파도에 닿기 전에 알부터 깨고 유체를 모아 잡습니다.'],
  [392.3,'첫 소킹조 미리 이동','1탱과 특임 1·2는 왼쪽에서 미리 자리를 잡습니다. 대상자가 오면 그대로 받으세요.'],
  [397.094,'물어뜯기 ① · 1탱과 특임 1·2','두 대상자는 금색 원이 뜨면 왼쪽 소킹조에 겹칩니다. 본대는 오른쪽에 남습니다.'],
  [402.603,'세 명 그대로 유지','소킹조 세 명이 두 원에 모두 들어왔는지 확인하세요. 정화가 걸리기 전에 자리를 뜨지 않습니다.'],
- [407.078,'두 번째 알 · 소킹 유지','1탱은 소킹 자리에서 왼쪽 알부터 당깁니다. 2탱은 6시 알을 받으러 3시로 나갑니다.'],
- [412.08,'네 알 회수 · 3시 경유','1번은 양옆 알을 12시로, 2번은 6시 알을 3시로 당깁니다. 정화가 걸릴 때까지 소킹을 유지합니다.'],
+ [407.078,'두 번째 알 · 6시 재확인','1탱은 소킹을 유지합니다. 2탱은 12시에서 다시 낙하 표시를 보고 가까운 쪽으로 갑니다.'],
+ [412.08,'오른쪽 알 · 3시 경유','2번은 6시 알을 3시로 당긴 뒤 12시로 복귀합니다. 1번은 소킹 자리에서 9시 알부터 당깁니다.'],
  [415.619,'첫 정화 · 세 방향으로 이탈','1탱은 오른쪽 끝, 특임 1은 9시 바깥, 특임 2는 9시 위쪽으로 갑니다. 화살표는 본대에서 빼세요.'],
- [420.626,'정화 발사 · 알 마무리','정화가 나가면 복귀합니다. 2번 죽기가 다시 당긴 알까지 파도가 오기 전에 모두 깹니다.'],
+ [420.626,'정화 발사 · 알 마무리','정화가 나가면 복귀합니다. 2번이 3시에서 당긴 알까지 파도가 오기 전에 모두 깹니다.'],
  [426.59,'첫 파도 · 오른쪽 틈','12시를 보고 오른쪽으로 피합니다. 반대편에서 오는 파도 사이로 돌아와 9시 쪽으로 붙습니다.'],
  [428.291,'뒷파도 · 두 발 사이','양쪽에서 좁혀 오는 독액을 보고 가운데로 돌아옵니다. 왼쪽 투사체가 지나기 전에 9시로 꺾지 마세요.'],
  [432.07,'뒷파도 통과 후 9시로','두 발 사이를 통과한 본대는 9시로 이동합니다. 2탱은 6시의 흉물 앞으로 갑니다.'],
@@ -1390,26 +1454,21 @@ const eggs=[
  [382.13,387.6,[[382.13,9.9,-24.5]],[]],
  [382.13,391.9,[[382.13,-30.5,11.3],[382.52,-30.5,11.3],[383.37,-30,-4],[384.105,-30,-4],[384.78,-7.2,-23.8]],['넉백','죽1']],
  [382.13,391,[[382.13,30.9,-9.8],[386.178,30.9,-9.8],[386.89,.5,-30.2]],['죽1']],
- [382.13,394.8,[[382.13,-15,32],[382.61,-15,32],[383.51,-3,31],[384.26,-3,31],[384.92,25,6.7],[390.624,25,6.7],[391.29,10.5,-28.4]],['넉백','죽2','죽2']],
+ [firstSouth.land,394.8,firstSouth.shell,['죽2','죽2']],
  [412.08,419.45,[[412.08,-21.6,-10.4],[413.335,-21.6,-10.4],[414,-14.1,-30.9]],['죽1']],
- [412.08,425.64,[[412.08,-14.8,31.9],[412.45,-14.8,31.9],[413.18,-2,31],[415.59,-2,31],[416.24,20.6,8.6],[420.15,20.6,8.6],[420.84,9.5,-26.3],[424.64,9.5,-26.3],[425.25,0,-28]],['넉백','죽2','죽2','모으기']],
+ [nextSouth.land,425.64,[...nextSouth.shell,[424.64,...nextSouth.finish],[425.25,0,-28]],['죽2','죽2','모으기']],
  [412.08,422.0,[[412.08,22.7,-9],[416.73,22.7,-9],[417.36,-9.2,-29.9]],['죽1']],
  [412.08,419.45,[[412.08,-11.1,-32.9]],[]],
  [510.08,515.6,[[510.08,-11.7,22.6],[512.894,-11.7,22.6],[513.5,-3.8,30]],['모으기']],
  [510.08,515.9,[[510.08,19.1,11],[511.105,19.1,11],[511.78,5,30.8],[513.05,5,30.8],[513.65,2.4,30]],['죽2','모으기']]
 ];
-const dks=[
- [[start,0,-27],[381.7,-7.2,-23.8],[384.78,-7.2,-23.8],[386.17,.5,-30.2],[387,.5,-30.2],[390,.5,-27],[391,-4,-26]],
- [[start,23,-2],[381,25,6.7],[384.92,25,6.7],[388,21,-14],[390.62,10.5,-28.4],[391.4,10.5,-28.4]],
- [[407,-8,-26],[413,-14.1,-30.9],[414,-14.1,-30.9],[416.73,-9.2,-29.9]],
- [[407,5,-22],[410,20,-15],[414,20.6,8.6],[416.24,20.6,8.6],[418.6,19,-12],[420.15,9.5,-26.3]],
- [[505,4,27],[510,5,30.8],[512,5,30.8],[513,2.4,30]]
-];
+const dk1=[[start,0,-27],[381.7,-7.2,-23.8],[384.78,-7.2,-23.8],[386.17,.5,-30.2],[387,.5,-30.2],[390,.5,-27],[391,-4,-26],[392.3,-4,-26]];
+const dk2=[[start,...firstSouth.walk[0].slice(1)],...firstSouth.walk,
+ [396,...nextSouth.walk[0].slice(1)],...nextSouth.walk,[422.9,4,-24]];
+const lastGrip=[[505,4,27],[510,5,30.8],[512,5,30.8],[513,2.4,30]];
 const supports=[
  [[start,-30.5,16],[382.6,-30.5,16],[383.5,-30,2],[386,-26,-17],[389,-6,-20]],
- [[start,35,-8],[382.13,35,-8],[384.8,24,-20],[388,5,-20]],
- [[start,-20,32],[382.61,-20,32],[383.6,-9,31],[387,17,21],[391,20,-6],[394,6,-19]],
- [[407,-20,31],[412.45,-20,31],[413.3,-8,31],[417,16,20],[421,21,-6],[424,6,-19]]
+ [[start,35,-8],[382.13,35,-8],[384.8,24,-20],[388,5,-20]]
 ];
 // Boss walls retain the original gap and speed. Tail shots use flight() instead.
 const waves=[
@@ -1446,7 +1505,7 @@ const measured=[
  [[-36.8,-17.8],[-39.7,10.2],[-5.4,24.7],[-20.3,28.9],[-21,-14.3]],
  [[41.6,15.7],[38.7,-10.4],[39,-20.2]]
 ];
-const viewPath=[[start,0,0,8.35],[393,0,0,8.35],[398,-8,-26,15.3],[405,-8,-26,15.3],[409,0,0,8.35],[421,0,0,8.35],[425,0,-7,9.2],[426.25,0,-7,9.2],[428.25,0,0,8.05],[432,0,0,8.35],[448,0,0,8.35],[456,-20,0,11.3],[460,-26,0,15],[475.616,-26,0,15],[478.05,-20,2,10.6],[482,-4,0,8.5],[484,-4,0,8.5],[487,-13,7,10.2],[490,-8,18,12],[499,-8,18,12],[505,0,0,8.35],[512,0,0,8.35],[518,0,17,11],[523,0,23,13.8],[528,0,23,13.8],[531,0,3,8.45],[533,0,0,8.15],[538,0,10,9.9],[543,8,15,11.25],[549,16,10,10.4],[556,23,0,11],[567,23,0,11],[571,25,-5,12.5],[575,25,-5,12.5],[577.1,7,0,9.45],[580,7,0,9.45],[581.6,7,0,8.0],[582.7,7,0,8.0],[585.8,23,0,10.3]];
+const viewPath=[[start,0,0,8.35],[393,0,0,8.35],[398,-8,-26,15.3],[404.3,-8,-26,15.3],[407.85,0,0,8.35],[421,0,0,8.35],[425,0,-7,9.2],[426.25,0,-7,9.2],[428.25,0,0,8.05],[432,0,0,8.35],[448,0,0,8.35],[456,-20,0,11.3],[460,-26,0,15],[475.616,-26,0,15],[478.05,-20,2,10.6],[482,-4,0,8.5],[484,-4,0,8.5],[487,-13,7,10.2],[490,-8,18,12],[499,-8,18,12],[505,0,0,8.35],[512,0,0,8.35],[518,0,17,11],[523,0,23,13.8],[528,0,23,13.8],[531,0,3,8.45],[533,0,0,8.15],[538,0,10,9.9],[543,8,15,11.25],[549,16,10,10.4],[556,23,0,11],[567,23,0,11],[571,25,-5,12.5],[575,25,-5,12.5],[577.1,7,0,9.45],[580,7,0,9.45],[581.6,7,0,8.0],[582.7,7,0,8.0],[585.8,23,0,10.3]];
 const tile=[[-31,-31],[-18,-44],[18,-44],[31,-31],[9,-9],[-9,-9]];
 const polygon=i=>tile.map(p=>rot(p,i));
 const fits=p=>Math.max(...p.map(Math.abs))<=44&&Math.abs(p[0])+Math.abs(p[1])<=62&&Math.max(...p.map(Math.abs))>=9;
@@ -1677,7 +1736,22 @@ function render(g,t,view='auto',compare=false){
    token(P(T),'2탱',blue)
   }
  }
- // Clutch movement. Show only the next leg of a grip and stop the first leg at 3.
+ // Reveal the landing first. Only after the reaction beat do we show a side.
+ const relay=southCalls.find(v=>t>=v.show&&t<v.home+.18);
+ if(relay&&t<relay.caught){
+  const {drop,leave,choice,via,first,stop,land}=relay;
+  const dot=P(drop);
+  if(t<first){
+   circle(dot,5*u,dim(lilac,.08),dim(lilac,.82),3);
+   tag(add(dot,0,64),t<leave?'6시 알 확인':choice+'  →  '+via,lilac,21)
+  }
+  if(t>=leave&&t<land){
+   const goal=P(stop);
+   circle(goal,18,dim(lilac,.09),dim(lilac,.68),2.5);
+   arrow(dot,goal,dim(lilac,.68),3.5,true,19)
+  }
+ }
+ // Show only the next leg of each grip.
  for(const [a,z,route,moves] of eggs){
   if(t<a-4.1||t>=z+1)continue;
   const q=pos(t,route),p=P(q);
@@ -1699,17 +1773,31 @@ function render(g,t,view='auto',compare=false){
  }
  for(let i=0;i<supports.length;i++){
   const A=supports[i];if(t<A[0][0]||t>=A.at(-1)[0])continue;
-  const p=P(pos(t,A)),back=t>=(i===1?382.13:i===3?413.15:383.5);
+  const p=P(pos(t,A)),back=t>=(i===1?382.13:383.5);
   if(back){arrow(p,P(pos(t+2.2,A)),teal,3);circle(p,11,gold,'#142334',3);if(i===1&&t<385)tag(add(p,57,-24),'복귀',teal,20)}
   else{circle(p,12,gold,'#182431',3);tag(add(p,i===0?-53:i===1?71:-57,i===1?23:20),i===1&&t>379?'넉백 생략':'넉백',gold,20)}
  }
- for(let i=0;i<dks.length;i++){
-  const A=dks[i];if(i===2||i===0&&t>=bites[0].setup)continue; if(t<A[0][0]||t>A.at(-1)[0]+1.3)continue;
-  const q=pos(t,A),p=P(q),c=i%2||i===4?lilac:pink;
-  if(i%2&&t>A[2][0]&&t<A[4][0])arrow(p,P(pos(t+1.6,A)),c,4);
-  const shift=i===3?[53,18]:i===4?[50,13]:i%2?[43,26]:[-42,-29];
-  line(p,add(p,...shift),c,2);token(add(p,...shift),i%2||i===4?'죽2':'죽1',c,22);
-  if(!eggs.some(([a,z,r])=>a<=t&&t<z&&Math.hypot(...pos(t,r).map((x,k)=>x-q[k]))<2))circle(p,7,c,'#091622',2)
+ for(const [A,id] of [[dk1,1],[dk2,2],[lastGrip,2]]){
+  if(t<A[0][0]||t>=A.at(-1)[0]+(A===lastGrip?1.3:0))continue;
+  // Clear the setup area while the first soak team takes over.
+  if(A===dk2&&t>=392.26&&t<=405.6)continue;
+  g.save();
+  if(A===dk2)g.globalAlpha*=1-cl((t-391.44)/.82)+cl((t-405.6)/.85);
+  const q=pos(t,A),p=P(q),c=id===2?lilac:pink;
+  if(A===dk2&&relay&&((t>=relay.leave&&t<relay.arrive)||(t>=relay.caught&&t<relay.last))){
+   const end=t<relay.arrive?relay.arrive:relay.last;
+   const reach=Math.min(t+1.75,end);
+   const legs=[p,...A.filter(k=>k[0]>t&&k[0]<reach).map(k=>P(k.slice(1))),P(pos(reach,A))];
+   for(let k=1;k<legs.length-1;k++)line(legs[k-1],legs[k],c,4,[9,8]);
+   arrow(legs.at(-2),legs.at(-1),c,4)
+  }
+  const shift=A===dk1?[-42,mix(-8,-29,cl((t-377)/2.7))]:A===lastGrip?[50,13]:
+   pos(t,[[start,-54,-28],[380.95,-54,-28],[381.95,-4,-55],[382.68,52,-25],[385.5,52,-25],[386.67,15,48],[387.6,-52,30],[392.26,-52,30],[405.6,52,23],
+          [408.5,52,23],[410.5,52,-28],[412,23,-53],[413.9,-42,-31],[415,-53,4],
+          [416.65,-53,5],[418.25,-52,-16],[419.8,24,50],[420.45,48,28]]);
+  line(p,add(p,...shift),c,2);token(add(p,...shift),'죽'+id,c,22);
+  if(!eggs.some(([a,z,r])=>a<=t&&t<z&&Math.hypot(...pos(t,r).map((x,k)=>x-q[k]))<2))circle(p,7,c,'#091622',2);
+  g.restore()
  }
  // The two interrupt targets move in from the two destroyed sectors.
  if(t>=510.08&&t<540.03){
@@ -1736,7 +1824,7 @@ function render(g,t,view='auto',compare=false){
  for(const [i,[a,z,r,p,q]] of busters.entries()){
   if(t<a||t>r+.3)continue;
   if(i===1)continue;
-  const w=i===0?pos(t,dks[0]):lerp(p,q,cl((t-z)/3));
+  const w=i===0?pos(t,dk1):lerp(p,q,cl((t-z)/3));
   if(i===2)token(P(w),'1탱',blue);
   if(i===0&&t<386.2)continue;
   if(t>=z)circle(P(w),26+3*Math.sin(t*18),null,red,3);
@@ -1857,11 +1945,12 @@ function render(g,t,view='auto',compare=false){
   tag([600,830],t<a?'유체 모으기 준비':'고어핀드의 손아귀',lilac,22)
  }
  else if(t>=518.4&&t<521.3)tag([600,827],'산성 배출  ·  공대 힐',orange,23);
- else if(t>=382.13&&t<391.5)tag([600,837],t<384.1?'9시 ↑    6시 →    3시 복귀':t<386.9?'죽1   9시 · 3시      /      죽2   6시 → 3시':'죽2   3시 → 12시',white,23);
+ else if(t>=start&&t<firstSouth.leave)tag([600,837],'죽2   12시 대기  ·  6시 알 확인',lilac,23);
+ else if(t>=firstSouth.leave&&t<391.5)tag([600,837],t<firstSouth.caught?'죽2   왼쪽으로 이동  ·  6시 → 9시':'죽2   9시 → 12시',lilac,23);
  g.restore()
 }
 return {start,end,stage,clocks,entries,chapters,render,cue,keys,timing,legendKey,measured,
- model:{biteAt,biteCenters,domeAt,domeOn,spiritAt,tails,pair,flight,released,incubatorRoute,tankSpot,bossWest,hits,crestRadius,bites,eggs,raid,dirs,rot,pos,special,fits,breaks,domes,wretchRoute,waves,waveParts}};
+ model:{dk1,dk2,southCalls,supports,biteAt,biteCenters,domeAt,domeOn,spiritAt,tails,pair,flight,released,incubatorRoute,tankSpot,bossWest,hits,crestRadius,bites,eggs,raid,dirs,rot,pos,special,fits,breaks,domes,wretchRoute,waves,waveParts}};
 })();
 
 const $=s=>document.getElementById(s),screenCtx=$('screen').getContext('2d',{alpha:false});
@@ -1944,7 +2033,7 @@ function update(){
  setText('now',phase===3?'3단계  ·  '+P3.clocks[P3.stage(elapsed)]+' 단상':p2?'2단계  ·  '+(elapsed<174.9?'관문 진입':elapsed<279?'양쪽 플랫폼':'중앙 플랫폼'):'1단계  ·  '+(c.stage===1?'잠수 전':'재등장 후'));
  setText('clock',pad(elapsed));
  setText('viewLabel',phase===3?'남은 단상  '+(4-P3.stage(elapsed))+' / 4':p2?(elapsed<279?'1조 7개  ·  2조 8개':'맹독심장  ·  9시'):'알 보유  '+roles.filter((_,i)=>carrying(c,i,t)).length+' / 8');
- legend(phase===3?P3.legendKey(elapsed):!p2?'p1':elapsed<177.75?'entry':elapsed>=P2.fangStart[0]&&elapsed<P2.breakAt?'fang':elapsed>=218&&elapsed<237?'first':elapsed<268?'p2':'heart');
+ legend(phase===3?P3.legendKey(elapsed):!p2?'p1':elapsed<177.75?'entry':elapsed>=P2.fangStart[0]&&elapsed<P2.breakAt?'fang':elapsed>=218&&elapsed<237?'first':elapsed<P2.markAt?'p2':'heart');
  const end=endAt();$('time').value=elapsed;$('time').style.setProperty('--progress',(elapsed-startAt())/(end-startAt())*100+'%');
  setText('stamp',pad(elapsed)+' / '+pad(end));$('time').setAttribute('aria-valuetext',pad(elapsed));
  const button=playing?'일시정지':elapsed>=end?'다시 재생':'재생';
